@@ -1,0 +1,1001 @@
+CustomerID,SeniorCitizen,Partner,Dependents,Tenure,InternetService,TechSupport,Contract,PaymentMethod,MonthlyCharges,TotalCharges,Churn
+CUST-0000,0,Yes,Yes,52,Fiber optic,Yes,Two year,Mailed check,56.13,2784.62,Yes
+CUST-0001,1,No,Yes,15,Fiber optic,No internet service,Two year,Electronic check,92.01,1332.77,No
+CUST-0002,0,Yes,No,61,Fiber optic,No,Month-to-month,Electronic check,38.36,2218.74,No
+CUST-0003,0,Yes,No,21,Fiber optic,Yes,One year,Credit card,69.96,1282.19,No
+CUST-0004,0,No,Yes,24,No,Yes,Month-to-month,Bank transfer,85.98,2025.1,No
+CUST-0005,0,Yes,No,3,DSL,Yes,Month-to-month,Electronic check,75.44,210.67,Yes
+CUST-0006,0,No,No,22,No,No internet service,Two year,Mailed check,36.92,724.82,No
+CUST-0007,0,No,Yes,53,Fiber optic,No,Month-to-month,Electronic check,51.98,2517.42,No
+CUST-0008,1,No,No,2,No,Yes,Month-to-month,Electronic check,90.54,154.94,No
+CUST-0009,0,No,Yes,30,Fiber optic,Yes,Month-to-month,Credit card,69.88,1822.15,No
+CUST-0010,1,No,No,38,Fiber optic,No,Month-to-month,Credit card,20.47,750.5,No
+CUST-0011,1,Yes,No,2,No,No,Month-to-month,Mailed check,88.49,150.43,Yes
+CUST-0012,0,No,No,64,DSL,No,One year,Credit card,23.18,1353.69,No
+CUST-0013,0,No,No,60,No,No,Month-to-month,Electronic check,87.12,4852.81,Yes
+CUST-0014,1,Yes,No,21,Fiber optic,Yes,Two year,Electronic check,38.22,688.8,Yes
+CUST-0015,1,No,No,33,Fiber optic,No,Two year,Credit card,106.23,3491.43,Yes
+CUST-0016,0,No,No,58,DSL,No internet service,Month-to-month,Electronic check,53.11,2722.81,Yes
+CUST-0017,0,Yes,Yes,22,Fiber optic,Yes,Month-to-month,Electronic check,49.42,973.76,No
+CUST-0018,0,Yes,Yes,49,DSL,No,Month-to-month,Mailed check,33.4,1465.72,Yes
+CUST-0019,0,No,Yes,59,DSL,No,One year,Credit card,47.5,2478.99,No
+CUST-0020,0,Yes,Yes,42,DSL,No,Month-to-month,Electronic check,98.9,3531.65,No
+CUST-0021,0,No,No,60,DSL,Yes,One year,Credit card,109.67,6313.06,No
+CUST-0022,0,Yes,No,15,No,No internet service,Month-to-month,Mailed check,53.15,793.29,No
+CUST-0023,0,No,No,62,No,No,One year,Credit card,60.37,3307.43,Yes
+CUST-0024,0,No,Yes,62,Fiber optic,No,Month-to-month,Electronic check,84.99,5003.05,Yes
+CUST-0025,0,No,Yes,47,Fiber optic,No,Month-to-month,Credit card,99.76,4507.19,No
+CUST-0026,0,Yes,Yes,62,DSL,Yes,Two year,Electronic check,73.37,4445.51,No
+CUST-0027,0,No,No,51,Fiber optic,Yes,One year,Electronic check,55.24,2573.25,No
+CUST-0028,0,Yes,Yes,55,No,No,Month-to-month,Electronic check,57.14,2814.1,Yes
+CUST-0029,0,No,No,64,No,Yes,Two year,Mailed check,82.61,4751.96,No
+CUST-0030,0,No,Yes,3,Fiber optic,No,Month-to-month,Credit card,20.29,58.25,Yes
+CUST-0031,1,No,No,51,Fiber optic,No,Two year,Mailed check,75.76,3757.57,Yes
+CUST-0032,0,No,Yes,7,DSL,No,One year,Credit card,51.99,319.25,Yes
+CUST-0033,0,No,No,21,No,No,Month-to-month,Mailed check,91.48,1739.81,Yes
+CUST-0034,0,Yes,Yes,39,DSL,No,Month-to-month,Bank transfer,28.37,1090.16,Yes
+CUST-0035,1,Yes,Yes,18,Fiber optic,Yes,Month-to-month,Electronic check,72.94,1274.85,Yes
+CUST-0036,0,Yes,No,4,Fiber optic,No,Month-to-month,Electronic check,63.29,252.59,No
+CUST-0037,0,No,No,60,Fiber optic,No,One year,Mailed check,77.81,4496.5,Yes
+CUST-0038,0,No,Yes,14,DSL,No,Month-to-month,Bank transfer,25.84,328.83,Yes
+CUST-0039,0,Yes,No,9,No,Yes,Month-to-month,Electronic check,72.2,609.9,Yes
+CUST-0040,0,No,Yes,53,DSL,No,Two year,Credit card,70.53,3548.02,No
+CUST-0041,0,No,No,2,Fiber optic,Yes,Two year,Mailed check,70.46,121.44,Yes
+CUST-0042,0,No,Yes,60,DSL,Yes,Month-to-month,Electronic check,74.31,4153.96,No
+CUST-0043,0,Yes,No,71,DSL,Yes,Month-to-month,Electronic check,80.88,5492.1,No
+CUST-0044,0,Yes,Yes,44,Fiber optic,No internet service,Month-to-month,Mailed check,92.45,3559.72,Yes
+CUST-0045,0,Yes,Yes,8,Fiber optic,Yes,Month-to-month,Mailed check,44.28,342.58,Yes
+CUST-0046,1,Yes,Yes,47,DSL,Yes,Two year,Credit card,94.25,4153.18,Yes
+CUST-0047,0,Yes,No,35,DSL,Yes,Month-to-month,Credit card,64.84,2253.14,No
+CUST-0048,1,No,Yes,36,Fiber optic,Yes,One year,Electronic check,26.94,830.54,No
+CUST-0049,0,No,No,50,Fiber optic,No,Month-to-month,Electronic check,25.27,1124.26,Yes
+CUST-0050,0,No,No,4,No,Yes,One year,Mailed check,50.08,188.35,Yes
+CUST-0051,0,No,No,2,DSL,Yes,One year,Electronic check,90.64,162.15,No
+CUST-0052,1,Yes,Yes,6,Fiber optic,No,Two year,Electronic check,83.69,480.63,Yes
+CUST-0053,0,Yes,No,54,DSL,No,Month-to-month,Mailed check,90.98,4735.32,Yes
+CUST-0054,0,No,No,4,DSL,No,Month-to-month,Electronic check,66.55,230.36,No
+CUST-0055,0,Yes,No,54,Fiber optic,No,Month-to-month,Electronic check,59.62,2984.71,No
+CUST-0056,0,No,Yes,63,Fiber optic,Yes,Two year,Bank transfer,33.27,1941.6,No
+CUST-0057,0,No,No,18,DSL,No,Two year,Credit card,49.54,807.36,Yes
+CUST-0058,0,No,No,44,DSL,Yes,One year,Mailed check,59.06,2572.49,No
+CUST-0059,0,No,No,34,DSL,No,One year,Bank transfer,27.97,926.37,No
+CUST-0060,0,Yes,No,62,No,No,One year,Credit card,39.86,2359.08,Yes
+CUST-0061,0,No,Yes,14,No,Yes,Month-to-month,Credit card,73.84,989.46,No
+CUST-0062,0,Yes,Yes,48,DSL,No,Two year,Credit card,86.21,3803.96,No
+CUST-0063,0,No,No,15,DSL,No internet service,Month-to-month,Bank transfer,109.85,1628.22,No
+CUST-0064,0,No,No,62,No,No internet service,Month-to-month,Bank transfer,103.98,6151.43,Yes
+CUST-0065,0,No,No,40,No,No,Month-to-month,Credit card,77.83,2986.64,No
+CUST-0066,0,No,No,53,Fiber optic,No,Month-to-month,Electronic check,57.91,3005.55,Yes
+CUST-0067,1,Yes,Yes,24,DSL,Yes,Month-to-month,Electronic check,77.26,1652.33,No
+CUST-0068,1,No,Yes,26,DSL,Yes,One year,Bank transfer,90.71,2290.21,No
+CUST-0069,0,Yes,Yes,60,Fiber optic,No,Month-to-month,Bank transfer,30.65,1617.01,No
+CUST-0070,0,No,Yes,41,Fiber optic,No,One year,Bank transfer,56.89,2103.44,No
+CUST-0071,0,No,No,29,DSL,No internet service,Month-to-month,Credit card,95.58,2495.58,Yes
+CUST-0072,0,No,No,15,Fiber optic,No,Month-to-month,Electronic check,54.54,815.46,No
+CUST-0073,0,Yes,Yes,45,DSL,No,Month-to-month,Bank transfer,71.47,3146.94,No
+CUST-0074,0,No,Yes,65,Fiber optic,No,Month-to-month,Bank transfer,72.9,4526.1,Yes
+CUST-0075,0,No,No,71,DSL,No internet service,One year,Mailed check,36.6,2492.21,No
+CUST-0076,1,No,No,9,DSL,No,Month-to-month,Credit card,52.6,442.3,Yes
+CUST-0077,1,No,No,1,Fiber optic,No,One year,Mailed check,50.11,49.71,Yes
+CUST-0078,0,No,No,8,Fiber optic,No,Month-to-month,Electronic check,22.36,165.36,Yes
+CUST-0079,0,Yes,No,63,No,No internet service,One year,Mailed check,22.18,1267.5,No
+CUST-0080,0,Yes,Yes,11,Fiber optic,Yes,Two year,Mailed check,94.85,912.36,Yes
+CUST-0081,0,No,Yes,8,DSL,No internet service,One year,Mailed check,44.58,345.2,No
+CUST-0082,0,No,No,35,Fiber optic,No,Month-to-month,Credit card,66.63,2239.16,Yes
+CUST-0083,0,Yes,No,35,DSL,No,Month-to-month,Electronic check,46.89,1489.6,No
+CUST-0084,0,No,Yes,33,No,No,Month-to-month,Mailed check,104.66,2948.76,No
+CUST-0085,0,Yes,No,5,Fiber optic,No,One year,Credit card,43.34,211.47,Yes
+CUST-0086,0,No,Yes,41,Fiber optic,Yes,Month-to-month,Electronic check,58.67,2048.77,No
+CUST-0087,0,No,Yes,28,DSL,No internet service,Month-to-month,Bank transfer,98.55,2636.76,No
+CUST-0088,0,Yes,Yes,7,Fiber optic,No,One year,Mailed check,95.77,667.4,No
+CUST-0089,0,No,Yes,12,No,No,Month-to-month,Electronic check,36.75,403.8,Yes
+CUST-0090,0,Yes,No,34,No,Yes,One year,Mailed check,92.24,2776.27,Yes
+CUST-0091,0,Yes,No,33,DSL,No,Month-to-month,Bank transfer,61.24,1931.46,No
+CUST-0092,0,Yes,Yes,48,DSL,No,Month-to-month,Electronic check,63.47,2962.99,No
+CUST-0093,0,No,No,23,No,No,One year,Credit card,32.01,686.14,No
+CUST-0094,1,Yes,No,62,No,No,Month-to-month,Electronic check,27.25,1681.15,No
+CUST-0095,0,Yes,No,37,DSL,No,One year,Credit card,85.51,2713.81,Yes
+CUST-0096,0,No,No,44,Fiber optic,No internet service,Month-to-month,Electronic check,64.68,2634.52,No
+CUST-0097,0,No,Yes,35,DSL,No,Month-to-month,Credit card,59.32,1988.52,Yes
+CUST-0098,1,No,No,65,No,No internet service,Two year,Bank transfer,85.66,5453.18,Yes
+CUST-0099,0,No,Yes,47,DSL,Yes,One year,Bank transfer,88.9,3663.9,No
+CUST-0100,0,No,Yes,3,DSL,No,One year,Bank transfer,34.3,99.81,Yes
+CUST-0101,0,No,No,1,Fiber optic,No,Month-to-month,Electronic check,74.92,69.89,Yes
+CUST-0102,0,Yes,Yes,5,DSL,No,One year,Bank transfer,32.18,146.34,No
+CUST-0103,0,No,No,14,Fiber optic,No internet service,Month-to-month,Mailed check,87.62,1066.91,Yes
+CUST-0104,0,Yes,No,27,Fiber optic,Yes,Month-to-month,Bank transfer,79.13,2093.34,No
+CUST-0105,0,No,Yes,9,DSL,Yes,Two year,Credit card,106.1,834.19,No
+CUST-0106,1,Yes,No,15,Fiber optic,No internet service,Month-to-month,Credit card,26.21,352.45,No
+CUST-0107,0,Yes,Yes,42,Fiber optic,Yes,Two year,Credit card,25.13,943.06,Yes
+CUST-0108,0,No,Yes,51,DSL,No,Month-to-month,Electronic check,45.4,2270.74,Yes
+CUST-0109,0,No,No,63,Fiber optic,No,Month-to-month,Mailed check,43.55,2608.95,Yes
+CUST-0110,0,Yes,No,52,No,No internet service,Month-to-month,Bank transfer,42.23,2128.99,Yes
+CUST-0111,0,No,No,4,Fiber optic,Yes,Two year,Mailed check,101.56,360.57,Yes
+CUST-0112,0,No,Yes,23,DSL,Yes,One year,Mailed check,42.46,921.63,No
+CUST-0113,0,Yes,No,15,DSL,No,Two year,Credit card,44.48,624.34,Yes
+CUST-0114,0,Yes,Yes,43,DSL,No internet service,One year,Credit card,88.35,3703.79,No
+CUST-0115,0,Yes,Yes,29,Fiber optic,No,One year,Credit card,60.48,1729.21,Yes
+CUST-0116,0,No,No,36,Fiber optic,No,Two year,Electronic check,89.9,2756.84,No
+CUST-0117,0,No,No,13,Fiber optic,No,Month-to-month,Mailed check,25.88,319.99,No
+CUST-0118,0,No,No,32,DSL,No internet service,Month-to-month,Mailed check,63.88,1753.43,Yes
+CUST-0119,0,No,Yes,71,DSL,No internet service,Month-to-month,Electronic check,23.03,1524.48,Yes
+CUST-0120,1,Yes,No,59,Fiber optic,No internet service,Two year,Electronic check,25.64,1351.11,No
+CUST-0121,1,No,Yes,28,Fiber optic,Yes,Two year,Electronic check,101.58,2548.49,No
+CUST-0122,0,Yes,No,66,DSL,Yes,Month-to-month,Mailed check,32.53,1938.6,No
+CUST-0123,0,No,No,42,Fiber optic,No,One year,Mailed check,67.92,2690.59,No
+CUST-0124,0,No,Yes,45,DSL,No internet service,Two year,Credit card,57.0,2308.78,No
+CUST-0125,0,Yes,Yes,62,No,Yes,Month-to-month,Credit card,51.26,3050.69,No
+CUST-0126,0,No,No,57,No,Yes,One year,Mailed check,100.99,5242.26,No
+CUST-0127,0,No,No,6,DSL,No,Two year,Credit card,21.96,113.35,No
+CUST-0128,0,Yes,No,28,DSL,Yes,Month-to-month,Electronic check,79.74,2160.3,No
+CUST-0129,0,No,No,28,Fiber optic,No,One year,Bank transfer,106.71,2667.77,No
+CUST-0130,0,Yes,No,44,DSL,No,Month-to-month,Credit card,70.42,2834.85,Yes
+CUST-0131,0,Yes,Yes,30,Fiber optic,No,Two year,Mailed check,104.31,2981.65,Yes
+CUST-0132,0,Yes,Yes,62,No,No,Two year,Credit card,24.7,1378.06,No
+CUST-0133,0,Yes,Yes,62,Fiber optic,No,Two year,Credit card,57.69,3070.62,No
+CUST-0134,0,No,Yes,1,No,No,Month-to-month,Credit card,43.41,39.33,Yes
+CUST-0135,0,No,No,27,Fiber optic,No,Two year,Bank transfer,85.77,2296.49,No
+CUST-0136,0,No,Yes,62,DSL,No,Two year,Electronic check,108.32,6354.93,No
+CUST-0137,0,Yes,Yes,3,Fiber optic,No,Month-to-month,Mailed check,43.09,122.9,No
+CUST-0138,0,No,Yes,70,Fiber optic,Yes,Two year,Bank transfer,78.88,5217.04,No
+CUST-0139,0,No,No,27,Fiber optic,Yes,Month-to-month,Mailed check,37.83,898.69,No
+CUST-0140,0,No,Yes,9,DSL,Yes,One year,Mailed check,70.88,582.26,Yes
+CUST-0141,0,No,No,62,DSL,Yes,Month-to-month,Mailed check,61.75,3685.47,No
+CUST-0142,0,Yes,Yes,37,No,No,Month-to-month,Bank transfer,107.48,3440.72,No
+CUST-0143,0,Yes,No,51,DSL,No internet service,Month-to-month,Electronic check,74.77,3400.21,No
+CUST-0144,0,No,Yes,44,No,No,One year,Mailed check,51.46,2018.45,No
+CUST-0145,0,Yes,No,24,No,No,Month-to-month,Electronic check,30.27,664.59,Yes
+CUST-0146,1,No,Yes,59,Fiber optic,No,One year,Electronic check,33.61,1977.15,No
+CUST-0147,0,No,No,32,Fiber optic,No,Month-to-month,Credit card,40.28,1108.67,Yes
+CUST-0148,0,No,No,52,Fiber optic,No,Month-to-month,Bank transfer,42.59,2054.79,No
+CUST-0149,0,Yes,Yes,62,No,Yes,Month-to-month,Bank transfer,96.56,5249.78,No
+CUST-0150,0,No,No,58,DSL,Yes,One year,Credit card,70.51,4071.59,No
+CUST-0151,1,Yes,No,52,Fiber optic,No,Month-to-month,Credit card,67.11,3025.57,No
+CUST-0152,0,Yes,Yes,12,Fiber optic,No internet service,One year,Electronic check,30.33,331.4,No
+CUST-0153,0,No,Yes,39,Fiber optic,Yes,Two year,Mailed check,97.41,3649.62,No
+CUST-0154,0,Yes,No,2,Fiber optic,Yes,One year,Bank transfer,85.05,162.56,No
+CUST-0155,0,Yes,Yes,3,DSL,No,Month-to-month,Mailed check,26.09,71.49,No
+CUST-0156,0,No,Yes,56,Fiber optic,Yes,Month-to-month,Mailed check,83.71,4228.26,Yes
+CUST-0157,0,Yes,Yes,59,No,No internet service,Two year,Credit card,68.92,3698.86,No
+CUST-0158,0,Yes,No,2,DSL,No,Month-to-month,Mailed check,27.36,48.68,Yes
+CUST-0159,0,No,No,2,No,No internet service,Two year,Electronic check,61.25,107.9,No
+CUST-0160,0,No,No,54,Fiber optic,No,Month-to-month,Credit card,63.62,3169.08,Yes
+CUST-0161,1,Yes,No,1,No,No,Two year,Mailed check,34.92,31.09,No
+CUST-0162,0,No,No,19,Fiber optic,No,One year,Credit card,105.11,1783.64,No
+CUST-0163,0,No,No,2,Fiber optic,No,Two year,Electronic check,96.5,183.06,Yes
+CUST-0164,0,Yes,No,53,DSL,No,Month-to-month,Electronic check,80.21,4231.07,No
+CUST-0165,0,Yes,Yes,44,No,Yes,One year,Mailed check,61.61,2549.67,Yes
+CUST-0166,0,No,No,32,DSL,No,Month-to-month,Credit card,57.06,1573.12,No
+CUST-0167,0,Yes,No,70,No,No,Month-to-month,Mailed check,78.59,4738.48,No
+CUST-0168,0,No,Yes,32,No,No internet service,One year,Mailed check,69.09,2194.77,No
+CUST-0169,0,No,Yes,68,DSL,No,Two year,Credit card,25.6,1557.31,Yes
+CUST-0170,1,Yes,Yes,55,DSL,No,Two year,Mailed check,66.13,3141.81,No
+CUST-0171,0,Yes,No,56,Fiber optic,Yes,One year,Electronic check,92.58,4872.67,No
+CUST-0172,0,No,Yes,17,DSL,No,Month-to-month,Credit card,61.33,983.75,No
+CUST-0173,1,No,No,38,No,No,Month-to-month,Credit card,24.68,888.39,Yes
+CUST-0174,0,No,No,24,DSL,No internet service,One year,Credit card,90.77,1939.09,No
+CUST-0175,0,No,No,69,DSL,No internet service,Month-to-month,Credit card,38.12,2241.7,No
+CUST-0176,0,Yes,Yes,70,No,Yes,Month-to-month,Mailed check,43.28,3013.7,No
+CUST-0177,0,No,Yes,11,Fiber optic,No internet service,Month-to-month,Mailed check,34.82,339.98,Yes
+CUST-0178,1,Yes,No,16,No,Yes,Month-to-month,Electronic check,49.72,756.86,Yes
+CUST-0179,1,Yes,No,59,DSL,No,Month-to-month,Bank transfer,88.11,4969.73,Yes
+CUST-0180,0,No,No,70,Fiber optic,No,Month-to-month,Bank transfer,66.74,4398.5,Yes
+CUST-0181,0,Yes,Yes,3,Fiber optic,Yes,Month-to-month,Electronic check,38.44,103.43,Yes
+CUST-0182,0,Yes,No,20,Fiber optic,No,Month-to-month,Bank transfer,99.0,1763.52,Yes
+CUST-0183,0,No,Yes,59,Fiber optic,Yes,Two year,Electronic check,99.16,5497.37,No
+CUST-0184,0,Yes,No,36,Fiber optic,Yes,Month-to-month,Mailed check,98.35,3469.48,Yes
+CUST-0185,0,Yes,Yes,19,Fiber optic,No,Month-to-month,Credit card,41.49,782.01,No
+CUST-0186,1,No,No,67,DSL,No,One year,Credit card,60.61,3516.25,Yes
+CUST-0187,1,No,Yes,19,Fiber optic,No internet service,Month-to-month,Mailed check,108.65,1802.64,Yes
+CUST-0188,0,No,Yes,20,DSL,No,Two year,Credit card,89.48,1774.77,Yes
+CUST-0189,0,No,Yes,71,Fiber optic,No,One year,Credit card,22.45,1530.96,Yes
+CUST-0190,0,No,Yes,52,DSL,No,Month-to-month,Bank transfer,25.87,1321.63,No
+CUST-0191,0,No,Yes,33,Fiber optic,Yes,Month-to-month,Mailed check,61.75,1794.02,No
+CUST-0192,0,No,Yes,40,Fiber optic,Yes,Two year,Bank transfer,101.83,3821.22,Yes
+CUST-0193,0,Yes,No,39,DSL,No,Two year,Bank transfer,68.48,2550.99,No
+CUST-0194,0,Yes,No,1,DSL,No,Month-to-month,Credit card,64.8,61.69,Yes
+CUST-0195,0,No,No,11,DSL,No,One year,Credit card,29.49,295.59,No
+CUST-0196,0,Yes,No,57,Fiber optic,No,Month-to-month,Mailed check,79.11,3843.29,No
+CUST-0197,1,Yes,Yes,50,No,No,Two year,Credit card,93.99,4405.49,No
+CUST-0198,0,No,No,23,DSL,Yes,Month-to-month,Credit card,54.24,1107.75,No
+CUST-0199,0,Yes,Yes,31,Fiber optic,Yes,Two year,Mailed check,89.81,2554.53,No
+CUST-0200,0,No,Yes,42,DSL,No internet service,One year,Credit card,106.8,4457.06,Yes
+CUST-0201,0,Yes,Yes,7,Fiber optic,No,One year,Bank transfer,38.34,244.19,Yes
+CUST-0202,1,No,No,16,No,No internet service,Month-to-month,Mailed check,67.1,1047.8,No
+CUST-0203,0,Yes,Yes,60,DSL,Yes,Month-to-month,Credit card,45.84,2415.62,No
+CUST-0204,0,Yes,No,2,Fiber optic,No internet service,Month-to-month,Electronic check,91.36,173.74,Yes
+CUST-0205,0,Yes,No,1,DSL,Yes,Month-to-month,Mailed check,71.98,71.73,Yes
+CUST-0206,0,No,No,48,DSL,Yes,Month-to-month,Mailed check,77.11,3202.66,Yes
+CUST-0207,0,Yes,No,12,DSL,No internet service,One year,Electronic check,91.81,937.84,No
+CUST-0208,0,Yes,No,69,DSL,Yes,Month-to-month,Credit card,55.64,3512.98,No
+CUST-0209,0,No,Yes,37,Fiber optic,No,Month-to-month,Credit card,102.36,3271.84,Yes
+CUST-0210,0,No,Yes,32,Fiber optic,Yes,Two year,Mailed check,67.97,2092.95,No
+CUST-0211,0,Yes,No,9,Fiber optic,No,Two year,Mailed check,34.22,304.03,No
+CUST-0212,0,Yes,Yes,19,DSL,No internet service,Two year,Credit card,82.63,1436.68,Yes
+CUST-0213,0,Yes,No,48,DSL,No,Two year,Credit card,91.39,3898.95,No
+CUST-0214,0,Yes,Yes,3,Fiber optic,No,Month-to-month,Bank transfer,48.51,133.18,Yes
+CUST-0215,1,No,Yes,20,No,Yes,Month-to-month,Mailed check,97.15,1862.4,No
+CUST-0216,1,Yes,Yes,24,DSL,No,One year,Mailed check,101.55,2074.93,Yes
+CUST-0217,0,Yes,Yes,54,No,No,One year,Electronic check,44.92,2276.3,No
+CUST-0218,0,No,Yes,33,Fiber optic,Yes,Month-to-month,Bank transfer,108.52,3373.43,No
+CUST-0219,0,Yes,Yes,24,Fiber optic,No,Two year,Credit card,32.66,741.24,No
+CUST-0220,0,Yes,Yes,36,Fiber optic,Yes,Month-to-month,Bank transfer,38.18,1218.21,No
+CUST-0221,0,Yes,Yes,38,DSL,No internet service,Month-to-month,Credit card,36.58,1330.42,No
+CUST-0222,0,No,Yes,25,DSL,No,Month-to-month,Credit card,100.46,2169.2,Yes
+CUST-0223,0,No,Yes,18,Fiber optic,Yes,One year,Bank transfer,78.89,1249.46,Yes
+CUST-0224,0,Yes,Yes,66,DSL,No,One year,Mailed check,33.69,2182.67,No
+CUST-0225,1,Yes,Yes,54,No,No,Month-to-month,Credit card,59.63,3093.82,No
+CUST-0226,0,No,Yes,35,Fiber optic,No,Two year,Bank transfer,75.38,2247.99,Yes
+CUST-0227,0,Yes,No,61,DSL,No internet service,Month-to-month,Electronic check,27.51,1488.91,Yes
+CUST-0228,0,Yes,Yes,41,Fiber optic,No,Month-to-month,Bank transfer,99.42,3595.88,Yes
+CUST-0229,0,No,Yes,33,DSL,No internet service,Two year,Electronic check,92.32,2713.33,No
+CUST-0230,1,No,Yes,68,Fiber optic,No,Two year,Credit card,65.47,3949.48,Yes
+CUST-0231,0,No,Yes,33,Fiber optic,Yes,Two year,Bank transfer,107.04,3035.6,No
+CUST-0232,0,Yes,Yes,14,No,No,Two year,Bank transfer,57.6,740.95,No
+CUST-0233,0,Yes,Yes,21,Fiber optic,No,One year,Electronic check,108.57,2188.57,Yes
+CUST-0234,1,Yes,No,48,Fiber optic,No,One year,Bank transfer,80.11,3618.45,No
+CUST-0235,0,Yes,No,20,Fiber optic,No internet service,Month-to-month,Bank transfer,77.12,1466.72,Yes
+CUST-0236,0,No,No,8,No,No,Month-to-month,Credit card,34.94,240.99,No
+CUST-0237,0,Yes,Yes,7,DSL,No internet service,Month-to-month,Bank transfer,99.37,690.53,Yes
+CUST-0238,0,Yes,Yes,67,DSL,No,Month-to-month,Mailed check,58.47,3822.58,No
+CUST-0239,0,No,Yes,17,DSL,No,One year,Electronic check,34.6,571.0,No
+CUST-0240,0,No,No,33,DSL,No,Month-to-month,Bank transfer,21.13,678.78,Yes
+CUST-0241,0,Yes,Yes,48,Fiber optic,No,Month-to-month,Electronic check,70.38,3344.14,Yes
+CUST-0242,0,No,Yes,59,Fiber optic,No internet service,Month-to-month,Electronic check,67.47,3708.6,Yes
+CUST-0243,0,No,No,22,Fiber optic,No,One year,Electronic check,84.74,1640.65,Yes
+CUST-0244,0,Yes,No,30,DSL,Yes,Month-to-month,Bank transfer,100.12,2830.95,No
+CUST-0245,0,Yes,Yes,38,Fiber optic,No,Two year,Bank transfer,27.15,991.91,No
+CUST-0246,1,Yes,Yes,51,DSL,No,Month-to-month,Electronic check,85.83,4205.25,Yes
+CUST-0247,0,Yes,Yes,54,Fiber optic,Yes,Month-to-month,Mailed check,36.87,1848.06,No
+CUST-0248,0,No,Yes,8,Fiber optic,Yes,One year,Electronic check,97.24,669.22,No
+CUST-0249,0,No,No,27,DSL,No,Two year,Mailed check,93.72,2291.74,No
+CUST-0250,0,Yes,Yes,27,DSL,No,Month-to-month,Electronic check,68.67,1832.05,Yes
+CUST-0251,0,Yes,Yes,21,DSL,No,One year,Credit card,83.92,1652.47,Yes
+CUST-0252,0,No,No,30,No,Yes,One year,Electronic check,48.29,1348.38,No
+CUST-0253,0,Yes,Yes,28,No,Yes,Month-to-month,Electronic check,62.41,1555.83,No
+CUST-0254,0,Yes,Yes,64,Fiber optic,No,Two year,Bank transfer,93.95,5443.19,No
+CUST-0255,0,Yes,No,69,DSL,No,One year,Mailed check,61.33,4165.34,No
+CUST-0256,0,Yes,No,61,Fiber optic,Yes,One year,Credit card,52.2,3024.89,Yes
+CUST-0257,0,No,Yes,48,Fiber optic,No,Two year,Mailed check,64.48,2996.33,No
+CUST-0258,0,Yes,No,19,Fiber optic,No,Two year,Credit card,94.54,1649.24,Yes
+CUST-0259,0,No,No,4,DSL,Yes,One year,Electronic check,50.17,189.55,Yes
+CUST-0260,0,Yes,Yes,35,DSL,Yes,Two year,Bank transfer,35.64,1106.77,No
+CUST-0261,0,Yes,No,64,Fiber optic,Yes,One year,Bank transfer,84.08,5143.38,Yes
+CUST-0262,0,No,Yes,49,Fiber optic,No internet service,One year,Mailed check,94.34,4225.76,No
+CUST-0263,0,Yes,Yes,17,DSL,No,One year,Bank transfer,29.06,452.71,No
+CUST-0264,0,No,Yes,44,DSL,No,One year,Mailed check,41.59,1733.7,No
+CUST-0265,0,Yes,Yes,30,Fiber optic,No,Month-to-month,Mailed check,32.78,974.0,No
+CUST-0266,1,Yes,No,46,No,No,Two year,Credit card,51.31,2028.88,Yes
+CUST-0267,1,Yes,Yes,6,No,No,Two year,Mailed check,60.53,353.63,Yes
+CUST-0268,0,Yes,Yes,37,Fiber optic,No,Month-to-month,Credit card,87.39,2890.23,No
+CUST-0269,0,Yes,Yes,24,Fiber optic,Yes,Two year,Bank transfer,78.6,1729.05,No
+CUST-0270,0,No,Yes,46,DSL,No,Month-to-month,Mailed check,75.88,2978.38,Yes
+CUST-0271,0,No,No,53,Fiber optic,No,Month-to-month,Mailed check,51.71,2453.29,Yes
+CUST-0272,0,Yes,No,60,Fiber optic,No,One year,Electronic check,95.73,5315.28,No
+CUST-0273,0,Yes,No,63,Fiber optic,No,Month-to-month,Mailed check,62.42,3375.73,No
+CUST-0274,0,No,Yes,32,Fiber optic,Yes,Two year,Mailed check,108.12,3195.73,No
+CUST-0275,0,No,No,33,DSL,No,Two year,Electronic check,77.07,2515.5,No
+CUST-0276,0,Yes,No,67,DSL,No,Month-to-month,Electronic check,31.36,1819.17,Yes
+CUST-0277,0,Yes,Yes,18,DSL,No internet service,Month-to-month,Bank transfer,80.86,1404.05,Yes
+CUST-0278,0,No,No,25,DSL,No,Month-to-month,Mailed check,49.26,1122.45,No
+CUST-0279,1,Yes,Yes,54,DSL,No,One year,Bank transfer,81.77,4187.19,No
+CUST-0280,0,No,No,58,No,No,Two year,Bank transfer,26.27,1354.59,Yes
+CUST-0281,0,Yes,No,67,Fiber optic,No internet service,One year,Electronic check,35.74,2092.68,No
+CUST-0282,0,No,No,46,Fiber optic,No,Month-to-month,Credit card,97.02,3900.9,Yes
+CUST-0283,1,No,No,24,No,No,One year,Bank transfer,40.45,835.45,Yes
+CUST-0284,0,Yes,Yes,32,No,No,Month-to-month,Credit card,95.33,2677.92,Yes
+CUST-0285,0,No,Yes,47,Fiber optic,No,One year,Mailed check,45.13,2014.28,Yes
+CUST-0286,0,Yes,No,23,No,No internet service,Month-to-month,Electronic check,77.86,1759.0,No
+CUST-0287,0,Yes,Yes,66,DSL,Yes,One year,Mailed check,82.47,5291.26,No
+CUST-0288,0,Yes,No,27,DSL,Yes,Month-to-month,Mailed check,66.14,1701.44,Yes
+CUST-0289,0,Yes,No,2,Fiber optic,No internet service,Two year,Electronic check,47.48,82.29,Yes
+CUST-0290,0,No,No,17,Fiber optic,No,Month-to-month,Mailed check,39.14,594.44,No
+CUST-0291,1,Yes,No,33,Fiber optic,No,One year,Electronic check,22.99,680.13,Yes
+CUST-0292,0,Yes,No,9,DSL,No,Two year,Credit card,47.36,378.29,No
+CUST-0293,0,Yes,No,43,DSL,Yes,Month-to-month,Mailed check,78.78,3141.1,Yes
+CUST-0294,0,Yes,Yes,48,Fiber optic,No,Two year,Electronic check,104.45,4664.32,No
+CUST-0295,0,No,Yes,39,DSL,No,One year,Bank transfer,98.41,3467.75,No
+CUST-0296,1,Yes,No,42,Fiber optic,No,Month-to-month,Mailed check,88.95,3373.77,Yes
+CUST-0297,0,No,Yes,26,Fiber optic,No,Month-to-month,Credit card,90.96,2304.14,Yes
+CUST-0298,0,No,No,50,Fiber optic,No internet service,One year,Electronic check,79.85,3866.31,Yes
+CUST-0299,0,No,Yes,25,Fiber optic,Yes,Month-to-month,Mailed check,43.43,973.02,Yes
+CUST-0300,0,Yes,Yes,24,No,No internet service,One year,Mailed check,101.65,2408.05,No
+CUST-0301,0,Yes,Yes,13,Fiber optic,Yes,Month-to-month,Mailed check,80.37,1037.42,Yes
+CUST-0302,0,Yes,No,60,Fiber optic,No,One year,Credit card,70.44,3799.58,Yes
+CUST-0303,0,Yes,Yes,7,Fiber optic,No internet service,Month-to-month,Electronic check,29.99,189.6,Yes
+CUST-0304,0,No,No,57,DSL,No,Two year,Bank transfer,60.23,3178.53,No
+CUST-0305,0,No,No,36,DSL,No,Two year,Bank transfer,61.43,2191.95,No
+CUST-0306,0,Yes,No,45,DSL,No,Two year,Bank transfer,97.81,4319.79,No
+CUST-0307,1,Yes,Yes,20,Fiber optic,No,One year,Electronic check,69.2,1197.69,No
+CUST-0308,0,Yes,Yes,65,Fiber optic,Yes,Month-to-month,Bank transfer,54.24,3204.45,No
+CUST-0309,0,Yes,Yes,8,No,No internet service,One year,Credit card,107.91,805.45,No
+CUST-0310,0,Yes,No,16,DSL,No,Month-to-month,Electronic check,29.96,443.63,No
+CUST-0311,0,Yes,No,14,DSL,No,Month-to-month,Mailed check,58.03,714.18,Yes
+CUST-0312,0,Yes,Yes,15,No,No,Month-to-month,Credit card,23.78,349.15,Yes
+CUST-0313,1,No,No,66,DSL,Yes,Month-to-month,Mailed check,86.59,5438.0,Yes
+CUST-0314,0,No,Yes,32,Fiber optic,Yes,One year,Bank transfer,102.63,3204.31,No
+CUST-0315,1,No,Yes,63,Fiber optic,No,One year,Credit card,45.2,2787.27,No
+CUST-0316,0,No,Yes,51,Fiber optic,No,Month-to-month,Electronic check,97.25,4772.54,Yes
+CUST-0317,0,Yes,Yes,25,DSL,No,Month-to-month,Credit card,46.3,1060.13,Yes
+CUST-0318,1,Yes,No,58,DSL,No internet service,Two year,Mailed check,101.97,5568.76,No
+CUST-0319,0,Yes,Yes,63,DSL,Yes,Month-to-month,Electronic check,87.86,4838.05,No
+CUST-0320,1,Yes,Yes,62,Fiber optic,No,Month-to-month,Credit card,92.44,5450.72,Yes
+CUST-0321,0,Yes,Yes,22,Fiber optic,Yes,Month-to-month,Credit card,21.62,417.08,No
+CUST-0322,1,No,Yes,58,DSL,No,One year,Credit card,106.65,5901.73,No
+CUST-0323,0,Yes,Yes,58,Fiber optic,Yes,One year,Credit card,85.4,4380.81,No
+CUST-0324,0,No,Yes,49,No,No internet service,Month-to-month,Electronic check,47.43,2016.44,No
+CUST-0325,0,Yes,Yes,52,DSL,Yes,Month-to-month,Mailed check,94.65,4305.55,No
+CUST-0326,0,No,No,42,Fiber optic,No internet service,One year,Credit card,45.34,1619.21,No
+CUST-0327,0,Yes,No,70,Fiber optic,No,One year,Electronic check,98.55,6607.46,No
+CUST-0328,0,No,No,15,DSL,No internet service,Month-to-month,Mailed check,30.13,433.81,No
+CUST-0329,0,Yes,No,54,DSL,No,Two year,Credit card,83.33,4172.41,No
+CUST-0330,0,Yes,Yes,60,Fiber optic,No internet service,Month-to-month,Mailed check,68.66,3601.37,No
+CUST-0331,0,Yes,No,8,No,Yes,Month-to-month,Mailed check,28.69,197.97,Yes
+CUST-0332,0,Yes,No,53,No,No,Two year,Electronic check,41.77,1888.09,No
+CUST-0333,0,No,No,60,Fiber optic,No internet service,Month-to-month,Mailed check,21.12,1108.63,No
+CUST-0334,0,Yes,Yes,5,Fiber optic,Yes,One year,Electronic check,62.19,305.86,No
+CUST-0335,0,No,No,68,Fiber optic,Yes,Month-to-month,Credit card,47.11,2839.02,Yes
+CUST-0336,0,Yes,No,6,Fiber optic,No,Month-to-month,Mailed check,73.85,400.18,Yes
+CUST-0337,0,No,Yes,47,Fiber optic,No internet service,Two year,Mailed check,46.75,1902.38,No
+CUST-0338,1,Yes,No,55,DSL,No,Month-to-month,Bank transfer,46.99,2282.98,Yes
+CUST-0339,0,Yes,Yes,40,Fiber optic,No,Two year,Credit card,86.89,3224.95,Yes
+CUST-0340,0,No,No,52,Fiber optic,Yes,Month-to-month,Credit card,24.33,1190.72,No
+CUST-0341,0,Yes,Yes,16,Fiber optic,Yes,Month-to-month,Bank transfer,101.26,1436.76,Yes
+CUST-0342,0,Yes,No,13,No,No internet service,Month-to-month,Bank transfer,96.7,1079.42,Yes
+CUST-0343,0,No,No,30,DSL,Yes,One year,Electronic check,80.1,2183.5,No
+CUST-0344,0,Yes,No,19,DSL,No,Month-to-month,Electronic check,73.39,1234.23,No
+CUST-0345,0,No,Yes,17,DSL,No internet service,Two year,Mailed check,100.31,1505.64,No
+CUST-0346,0,Yes,No,63,Fiber optic,Yes,Month-to-month,Mailed check,36.68,2296.93,Yes
+CUST-0347,0,No,Yes,19,Fiber optic,No,Two year,Mailed check,27.11,485.44,Yes
+CUST-0348,0,No,Yes,58,DSL,Yes,Month-to-month,Mailed check,41.56,2250.26,No
+CUST-0349,1,No,Yes,55,Fiber optic,No,Two year,Electronic check,91.51,4591.99,No
+CUST-0350,0,No,Yes,62,Fiber optic,Yes,One year,Credit card,23.12,1310.65,No
+CUST-0351,0,Yes,No,23,Fiber optic,No,One year,Mailed check,72.45,1551.6,No
+CUST-0352,1,Yes,No,9,Fiber optic,No,Two year,Credit card,109.59,941.4,Yes
+CUST-0353,0,No,No,12,Fiber optic,No,One year,Mailed check,97.01,1112.11,No
+CUST-0354,0,Yes,Yes,1,No,No,One year,Bank transfer,66.93,58.61,No
+CUST-0355,0,Yes,No,58,DSL,Yes,Month-to-month,Mailed check,25.73,1380.44,Yes
+CUST-0356,1,Yes,Yes,1,DSL,No,Month-to-month,Mailed check,94.82,86.46,Yes
+CUST-0357,1,No,Yes,34,Fiber optic,No,Two year,Mailed check,73.91,2464.14,Yes
+CUST-0358,0,Yes,Yes,48,No,No,One year,Electronic check,30.34,1375.8,Yes
+CUST-0359,0,Yes,No,1,Fiber optic,Yes,One year,Bank transfer,28.45,26.45,No
+CUST-0360,0,No,No,16,DSL,No,Month-to-month,Mailed check,101.87,1413.64,Yes
+CUST-0361,0,Yes,Yes,61,DSL,Yes,Month-to-month,Mailed check,80.23,4604.53,Yes
+CUST-0362,0,No,No,64,Fiber optic,No,Month-to-month,Credit card,94.64,5254.9,Yes
+CUST-0363,1,No,No,63,DSL,Yes,One year,Bank transfer,99.11,5623.16,No
+CUST-0364,0,No,Yes,69,Fiber optic,No,Month-to-month,Mailed check,71.46,4296.78,No
+CUST-0365,0,Yes,Yes,22,No,Yes,Month-to-month,Credit card,66.57,1396.89,Yes
+CUST-0366,0,Yes,No,67,Fiber optic,No internet service,Month-to-month,Credit card,58.74,3467.0,Yes
+CUST-0367,0,No,Yes,26,Fiber optic,No internet service,Month-to-month,Electronic check,48.53,1146.68,Yes
+CUST-0368,0,No,Yes,16,Fiber optic,Yes,One year,Credit card,59.11,930.96,No
+CUST-0369,0,No,No,51,DSL,No,Month-to-month,Mailed check,89.65,4026.45,Yes
+CUST-0370,1,No,No,57,No,Yes,One year,Electronic check,74.17,3915.56,No
+CUST-0371,1,No,Yes,29,Fiber optic,No,Month-to-month,Electronic check,100.33,2656.12,Yes
+CUST-0372,0,No,No,69,Fiber optic,No,Month-to-month,Mailed check,59.9,3524.37,No
+CUST-0373,1,Yes,Yes,47,Fiber optic,No,Month-to-month,Bank transfer,74.64,3399.03,Yes
+CUST-0374,0,No,Yes,62,Fiber optic,No,Month-to-month,Credit card,76.82,4097.74,No
+CUST-0375,0,No,No,69,Fiber optic,Yes,Month-to-month,Electronic check,73.25,4655.66,No
+CUST-0376,0,No,Yes,16,DSL,No,Month-to-month,Bank transfer,83.24,1244.07,Yes
+CUST-0377,0,Yes,Yes,48,No,Yes,One year,Mailed check,41.37,1875.08,No
+CUST-0378,1,Yes,Yes,39,No,No,Month-to-month,Credit card,66.11,2457.87,Yes
+CUST-0379,0,Yes,No,33,Fiber optic,No,One year,Credit card,29.38,860.94,Yes
+CUST-0380,0,Yes,No,23,No,No,Two year,Electronic check,54.61,1069.51,No
+CUST-0381,0,No,No,10,DSL,Yes,One year,Credit card,63.89,612.4,No
+CUST-0382,0,Yes,Yes,69,Fiber optic,No,Month-to-month,Credit card,78.7,5052.07,Yes
+CUST-0383,0,No,Yes,34,Fiber optic,No,Month-to-month,Credit card,105.55,3500.48,No
+CUST-0384,0,No,No,52,Fiber optic,Yes,Month-to-month,Credit card,74.06,3747.94,Yes
+CUST-0385,0,No,No,10,Fiber optic,No,Month-to-month,Mailed check,86.92,848.77,No
+CUST-0386,0,No,No,19,DSL,No internet service,Two year,Bank transfer,65.56,1149.43,No
+CUST-0387,0,No,Yes,58,DSL,No internet service,Month-to-month,Mailed check,77.07,4023.25,No
+CUST-0388,0,No,No,1,Fiber optic,No,Month-to-month,Mailed check,26.38,25.56,Yes
+CUST-0389,0,Yes,Yes,69,DSL,No,One year,Electronic check,42.9,2716.47,Yes
+CUST-0390,0,Yes,No,4,Fiber optic,Yes,One year,Credit card,52.57,184.52,No
+CUST-0391,0,Yes,Yes,16,DSL,No internet service,One year,Mailed check,62.52,978.56,No
+CUST-0392,0,Yes,Yes,24,DSL,Yes,Month-to-month,Credit card,24.11,568.45,No
+CUST-0393,0,Yes,No,2,Fiber optic,No internet service,Month-to-month,Mailed check,32.6,59.98,Yes
+CUST-0394,1,No,Yes,32,Fiber optic,No,Month-to-month,Mailed check,44.91,1237.87,Yes
+CUST-0395,0,Yes,No,24,No,No,Month-to-month,Electronic check,107.44,2341.78,Yes
+CUST-0396,0,Yes,Yes,12,Fiber optic,No internet service,Month-to-month,Bank transfer,49.82,580.22,No
+CUST-0397,1,Yes,Yes,50,DSL,Yes,Month-to-month,Bank transfer,63.38,3122.31,Yes
+CUST-0398,0,No,No,35,No,No,Month-to-month,Mailed check,37.65,1160.31,No
+CUST-0399,0,No,Yes,33,Fiber optic,No,Month-to-month,Electronic check,74.97,2127.76,No
+CUST-0400,0,No,No,33,DSL,Yes,Month-to-month,Credit card,45.26,1466.1,Yes
+CUST-0401,1,Yes,No,61,Fiber optic,No,One year,Credit card,38.63,2140.61,Yes
+CUST-0402,1,Yes,No,51,No,No,One year,Mailed check,66.49,3157.91,No
+CUST-0403,0,Yes,Yes,43,Fiber optic,No,Two year,Bank transfer,20.5,877.28,No
+CUST-0404,0,Yes,Yes,12,DSL,Yes,Month-to-month,Electronic check,20.69,213.52,No
+CUST-0405,0,Yes,Yes,67,DSL,No internet service,Month-to-month,Bank transfer,39.72,2520.85,Yes
+CUST-0406,1,No,No,65,DSL,Yes,Month-to-month,Credit card,23.3,1304.16,No
+CUST-0407,1,Yes,No,33,Fiber optic,Yes,One year,Bank transfer,29.72,888.88,Yes
+CUST-0408,0,No,Yes,40,Fiber optic,Yes,One year,Credit card,50.5,1960.56,No
+CUST-0409,0,Yes,Yes,43,DSL,Yes,Month-to-month,Electronic check,92.23,3628.87,No
+CUST-0410,0,No,No,44,No,Yes,Two year,Electronic check,71.48,3143.79,No
+CUST-0411,0,No,Yes,29,Fiber optic,No internet service,Month-to-month,Mailed check,66.14,1791.2,No
+CUST-0412,0,No,No,13,Fiber optic,No,Month-to-month,Mailed check,46.41,541.9,No
+CUST-0413,0,No,Yes,12,No,Yes,One year,Bank transfer,103.86,1100.52,No
+CUST-0414,0,Yes,No,46,DSL,Yes,Two year,Electronic check,55.73,2313.83,No
+CUST-0415,0,Yes,Yes,2,Fiber optic,No,One year,Electronic check,27.84,50.44,Yes
+CUST-0416,1,Yes,Yes,35,Fiber optic,No internet service,Two year,Mailed check,75.54,2274.57,No
+CUST-0417,0,No,No,8,No,Yes,Month-to-month,Credit card,30.25,219.12,Yes
+CUST-0418,0,Yes,No,26,Fiber optic,Yes,Two year,Bank transfer,51.07,1221.11,Yes
+CUST-0419,0,Yes,No,34,DSL,Yes,Month-to-month,Bank transfer,65.67,2139.92,Yes
+CUST-0420,1,Yes,Yes,7,No,Yes,Two year,Mailed check,98.68,655.19,Yes
+CUST-0421,0,Yes,No,68,DSL,Yes,Month-to-month,Electronic check,64.42,4189.19,No
+CUST-0422,0,No,No,58,No,No,Two year,Mailed check,83.2,4107.81,No
+CUST-0423,0,No,Yes,29,No,Yes,Month-to-month,Mailed check,109.35,2799.02,No
+CUST-0424,0,Yes,No,36,DSL,No,One year,Mailed check,31.83,1087.73,No
+CUST-0425,0,Yes,No,21,Fiber optic,Yes,Month-to-month,Mailed check,44.73,866.62,No
+CUST-0426,0,Yes,No,36,DSL,No internet service,One year,Credit card,55.51,1700.2,No
+CUST-0427,1,No,Yes,10,Fiber optic,No internet service,Month-to-month,Credit card,57.96,562.6,Yes
+CUST-0428,0,No,Yes,24,Fiber optic,No,Month-to-month,Electronic check,56.99,1321.15,Yes
+CUST-0429,1,No,Yes,64,Fiber optic,No,Month-to-month,Mailed check,101.68,6066.72,Yes
+CUST-0430,0,Yes,No,49,No,No,Month-to-month,Credit card,84.26,3550.59,No
+CUST-0431,0,No,Yes,36,Fiber optic,No,Two year,Electronic check,74.71,2595.36,Yes
+CUST-0432,0,No,No,24,Fiber optic,No,Month-to-month,Mailed check,47.84,1076.47,Yes
+CUST-0433,0,No,No,23,No,No,Two year,Bank transfer,94.14,2094.4,No
+CUST-0434,0,No,No,62,No,No internet service,Month-to-month,Credit card,105.96,6324.88,Yes
+CUST-0435,0,No,Yes,37,DSL,No internet service,Month-to-month,Electronic check,93.91,3371.99,No
+CUST-0436,0,Yes,Yes,12,No,No,One year,Bank transfer,20.14,224.21,No
+CUST-0437,0,Yes,No,55,DSL,No,One year,Mailed check,77.28,3702.31,No
+CUST-0438,0,Yes,No,13,No,Yes,Month-to-month,Mailed check,24.6,304.03,Yes
+CUST-0439,1,Yes,Yes,23,DSL,Yes,One year,Mailed check,43.18,936.6,No
+CUST-0440,0,No,Yes,30,DSL,No,One year,Credit card,25.36,731.39,No
+CUST-0441,0,Yes,Yes,17,Fiber optic,Yes,Month-to-month,Electronic check,74.34,1106.42,No
+CUST-0442,0,Yes,No,62,Fiber optic,No internet service,Two year,Bank transfer,81.79,4458.64,No
+CUST-0443,0,Yes,Yes,13,Fiber optic,Yes,Two year,Electronic check,30.3,387.42,No
+CUST-0444,0,No,Yes,59,DSL,No,One year,Credit card,54.55,3097.75,Yes
+CUST-0445,1,Yes,Yes,19,Fiber optic,No,Month-to-month,Electronic check,61.06,1144.17,Yes
+CUST-0446,0,No,No,49,No,No,One year,Credit card,53.21,2512.93,No
+CUST-0447,0,No,Yes,12,Fiber optic,No,Month-to-month,Mailed check,30.89,348.28,No
+CUST-0448,0,No,No,61,DSL,No internet service,Month-to-month,Bank transfer,57.71,3337.68,Yes
+CUST-0449,0,Yes,No,19,Fiber optic,No,Month-to-month,Mailed check,87.61,1636.91,Yes
+CUST-0450,0,No,No,9,DSL,No,Month-to-month,Electronic check,26.39,222.5,No
+CUST-0451,0,Yes,Yes,71,No,Yes,Two year,Mailed check,27.22,1826.05,No
+CUST-0452,0,Yes,Yes,28,No,No,One year,Bank transfer,51.93,1270.06,No
+CUST-0453,1,Yes,Yes,52,Fiber optic,No internet service,One year,Mailed check,104.76,5017.65,Yes
+CUST-0454,0,No,No,16,Fiber optic,No,Month-to-month,Bank transfer,80.17,1228.15,No
+CUST-0455,0,No,Yes,69,Fiber optic,No internet service,Month-to-month,Bank transfer,81.08,4982.71,No
+CUST-0456,0,Yes,No,12,Fiber optic,No,Month-to-month,Mailed check,52.57,555.35,No
+CUST-0457,0,No,Yes,25,No,Yes,Two year,Credit card,73.43,1646.8,No
+CUST-0458,0,No,Yes,52,Fiber optic,Yes,Month-to-month,Electronic check,20.91,963.61,Yes
+CUST-0459,0,No,Yes,53,Fiber optic,No,Two year,Credit card,77.25,3612.1,No
+CUST-0460,1,Yes,Yes,23,Fiber optic,No,One year,Credit card,102.2,2147.81,No
+CUST-0461,1,No,No,16,Fiber optic,No internet service,Month-to-month,Mailed check,75.13,1185.46,Yes
+CUST-0462,1,No,No,57,No,No,One year,Electronic check,98.63,5206.22,No
+CUST-0463,0,Yes,No,39,Fiber optic,No,Month-to-month,Electronic check,85.16,2916.67,Yes
+CUST-0464,0,No,No,53,Fiber optic,No,Two year,Credit card,30.85,1408.67,Yes
+CUST-0465,0,Yes,Yes,42,DSL,No,Two year,Mailed check,101.22,4057.48,Yes
+CUST-0466,0,No,No,58,Fiber optic,Yes,Month-to-month,Electronic check,25.98,1367.34,Yes
+CUST-0467,0,No,No,39,Fiber optic,Yes,Month-to-month,Credit card,68.06,2583.4,No
+CUST-0468,0,No,No,14,DSL,Yes,One year,Electronic check,32.79,435.61,No
+CUST-0469,0,No,Yes,5,DSL,Yes,Two year,Mailed check,21.05,102.03,No
+CUST-0470,0,No,No,35,Fiber optic,Yes,Month-to-month,Mailed check,57.98,1807.68,No
+CUST-0471,0,No,No,18,Fiber optic,Yes,One year,Mailed check,46.55,799.23,No
+CUST-0472,0,Yes,Yes,9,Fiber optic,No,One year,Electronic check,63.74,510.33,No
+CUST-0473,0,No,Yes,58,DSL,No,One year,Bank transfer,71.95,4134.96,Yes
+CUST-0474,0,No,No,17,Fiber optic,No internet service,Month-to-month,Electronic check,23.94,384.78,No
+CUST-0475,0,No,No,7,DSL,Yes,One year,Bank transfer,31.07,195.45,No
+CUST-0476,0,Yes,Yes,46,Fiber optic,No,Two year,Mailed check,70.28,2878.64,No
+CUST-0477,0,Yes,No,13,DSL,No,Month-to-month,Credit card,50.89,581.28,No
+CUST-0478,0,Yes,Yes,40,DSL,Yes,Month-to-month,Bank transfer,85.63,3268.31,Yes
+CUST-0479,0,No,No,42,DSL,No internet service,Two year,Mailed check,78.71,2918.4,No
+CUST-0480,0,No,No,9,Fiber optic,Yes,Month-to-month,Mailed check,96.1,812.4,Yes
+CUST-0481,0,Yes,No,50,DSL,No internet service,Two year,Bank transfer,82.32,3661.99,No
+CUST-0482,0,Yes,No,27,Fiber optic,No internet service,Month-to-month,Credit card,58.69,1504.28,Yes
+CUST-0483,0,Yes,No,66,Fiber optic,No,Month-to-month,Mailed check,80.57,5170.01,No
+CUST-0484,0,No,Yes,5,Fiber optic,No,Two year,Bank transfer,44.78,216.44,Yes
+CUST-0485,1,Yes,Yes,29,Fiber optic,No,Month-to-month,Credit card,47.57,1330.04,Yes
+CUST-0486,0,No,No,37,No,No,Month-to-month,Credit card,91.01,2957.08,Yes
+CUST-0487,0,No,No,38,DSL,No,Month-to-month,Mailed check,60.18,1974.13,Yes
+CUST-0488,0,No,No,8,Fiber optic,Yes,One year,Electronic check,91.85,701.62,Yes
+CUST-0489,0,Yes,Yes,65,DSL,Yes,Month-to-month,Electronic check,94.02,5532.27,No
+CUST-0490,0,No,Yes,17,DSL,No,Month-to-month,Mailed check,97.18,1511.39,Yes
+CUST-0491,0,Yes,Yes,71,Fiber optic,No,Two year,Credit card,102.5,6219.88,Yes
+CUST-0492,1,Yes,Yes,45,Fiber optic,No internet service,Month-to-month,Mailed check,58.79,2351.73,Yes
+CUST-0493,0,Yes,Yes,4,No,Yes,One year,Bank transfer,48.7,166.56,No
+CUST-0494,0,Yes,Yes,36,Fiber optic,No internet service,Month-to-month,Electronic check,72.4,2559.17,No
+CUST-0495,0,No,Yes,70,No,Yes,One year,Bank transfer,53.41,3314.39,No
+CUST-0496,1,No,Yes,31,DSL,No,Month-to-month,Mailed check,74.1,2144.57,No
+CUST-0497,0,No,No,19,DSL,No,Two year,Mailed check,83.5,1357.8,No
+CUST-0498,0,No,Yes,61,DSL,No,Month-to-month,Credit card,81.96,4749.72,Yes
+CUST-0499,0,Yes,Yes,54,DSL,Yes,Month-to-month,Credit card,53.71,2605.82,Yes
+CUST-0500,0,Yes,Yes,39,Fiber optic,No,Month-to-month,Credit card,35.02,1344.87,No
+CUST-0501,0,Yes,Yes,19,Fiber optic,No internet service,Month-to-month,Bank transfer,58.75,1097.52,No
+CUST-0502,0,Yes,No,39,DSL,No,Month-to-month,Credit card,32.83,1150.79,No
+CUST-0503,0,No,Yes,67,No,No,Month-to-month,Mailed check,100.11,6607.73,Yes
+CUST-0504,0,Yes,No,45,No,No internet service,Two year,Credit card,51.13,2299.52,Yes
+CUST-0505,1,No,No,13,DSL,No,Month-to-month,Electronic check,33.9,429.16,Yes
+CUST-0506,0,Yes,No,58,DSL,No,Month-to-month,Credit card,22.29,1262.74,No
+CUST-0507,1,Yes,Yes,20,DSL,Yes,One year,Bank transfer,78.12,1386.4,Yes
+CUST-0508,0,Yes,Yes,61,DSL,No internet service,One year,Electronic check,77.32,4417.05,No
+CUST-0509,0,Yes,Yes,39,DSL,No,Month-to-month,Electronic check,50.65,1698.98,Yes
+CUST-0510,0,No,No,1,Fiber optic,Yes,Month-to-month,Electronic check,26.45,22.86,No
+CUST-0511,0,No,No,3,DSL,Yes,Month-to-month,Bank transfer,56.87,170.58,No
+CUST-0512,0,No,No,62,Fiber optic,No internet service,One year,Mailed check,48.01,2675.97,No
+CUST-0513,0,No,No,63,No,Yes,One year,Credit card,80.94,4906.61,No
+CUST-0514,0,Yes,Yes,25,Fiber optic,No internet service,Month-to-month,Electronic check,74.52,1808.97,No
+CUST-0515,0,Yes,Yes,56,No,Yes,Two year,Electronic check,52.81,2894.38,No
+CUST-0516,0,No,Yes,33,DSL,No internet service,Two year,Electronic check,39.61,1306.66,No
+CUST-0517,0,No,No,38,Fiber optic,No,One year,Mailed check,108.92,3668.05,No
+CUST-0518,0,Yes,No,6,Fiber optic,No,Two year,Mailed check,60.86,312.6,No
+CUST-0519,0,Yes,Yes,58,DSL,No internet service,Month-to-month,Bank transfer,81.94,4332.77,No
+CUST-0520,1,No,Yes,44,DSL,No,Month-to-month,Mailed check,32.65,1249.14,No
+CUST-0521,0,No,No,45,Fiber optic,No,Month-to-month,Credit card,63.7,2446.17,No
+CUST-0522,0,No,Yes,32,Fiber optic,Yes,Month-to-month,Bank transfer,22.48,650.35,Yes
+CUST-0523,0,Yes,Yes,45,Fiber optic,Yes,Month-to-month,Bank transfer,65.49,2851.45,Yes
+CUST-0524,0,No,No,61,Fiber optic,Yes,Two year,Credit card,106.76,6088.58,No
+CUST-0525,1,No,No,47,Fiber optic,No,Month-to-month,Credit card,54.58,2300.82,Yes
+CUST-0526,0,No,No,21,DSL,Yes,Month-to-month,Credit card,23.51,468.11,No
+CUST-0527,0,No,Yes,36,DSL,Yes,Month-to-month,Bank transfer,22.79,725.93,No
+CUST-0528,0,No,No,19,DSL,No,Two year,Bank transfer,54.92,889.21,No
+CUST-0529,0,Yes,Yes,20,DSL,No,Month-to-month,Bank transfer,34.4,663.68,No
+CUST-0530,1,No,Yes,57,No,No,Month-to-month,Credit card,22.1,1188.6,Yes
+CUST-0531,0,Yes,No,18,Fiber optic,Yes,Month-to-month,Credit card,88.06,1528.56,No
+CUST-0532,0,No,Yes,47,Fiber optic,Yes,Month-to-month,Electronic check,61.27,2464.56,No
+CUST-0533,0,No,No,49,DSL,No internet service,Two year,Mailed check,46.03,2200.36,No
+CUST-0534,0,No,No,14,Fiber optic,Yes,Two year,Electronic check,101.01,1333.43,No
+CUST-0535,0,Yes,Yes,15,DSL,No internet service,Month-to-month,Credit card,30.45,426.84,No
+CUST-0536,0,Yes,Yes,31,DSL,No internet service,Two year,Bank transfer,106.03,3101.85,Yes
+CUST-0537,0,Yes,No,1,DSL,No,One year,Credit card,48.26,47.28,Yes
+CUST-0538,1,No,No,54,Fiber optic,Yes,Two year,Mailed check,99.96,5063.39,No
+CUST-0539,0,No,No,3,Fiber optic,No internet service,Month-to-month,Electronic check,74.26,208.78,Yes
+CUST-0540,0,Yes,No,16,Fiber optic,No,Month-to-month,Electronic check,94.4,1508.29,Yes
+CUST-0541,0,Yes,No,57,Fiber optic,No,Month-to-month,Bank transfer,108.56,5962.12,Yes
+CUST-0542,1,No,No,12,No,No,One year,Electronic check,45.96,505.38,No
+CUST-0543,0,Yes,Yes,16,DSL,Yes,Month-to-month,Electronic check,106.5,1629.21,No
+CUST-0544,0,No,Yes,24,DSL,Yes,Month-to-month,Credit card,55.05,1200.16,No
+CUST-0545,0,Yes,Yes,28,DSL,No,Month-to-month,Electronic check,54.7,1354.44,Yes
+CUST-0546,0,Yes,Yes,8,Fiber optic,No,One year,Electronic check,50.63,380.55,No
+CUST-0547,0,Yes,No,36,No,No,Month-to-month,Electronic check,68.73,2447.63,Yes
+CUST-0548,0,No,Yes,8,DSL,No,One year,Bank transfer,33.87,268.08,Yes
+CUST-0549,0,No,Yes,58,No,No,Two year,Bank transfer,69.83,3650.33,No
+CUST-0550,0,Yes,No,60,No,No,Month-to-month,Credit card,68.75,3832.75,Yes
+CUST-0551,0,No,Yes,50,DSL,No internet service,One year,Electronic check,88.57,3904.81,No
+CUST-0552,1,No,No,28,Fiber optic,Yes,Month-to-month,Bank transfer,95.03,2659.1,No
+CUST-0553,1,No,No,41,Fiber optic,No,Two year,Bank transfer,59.64,2438.31,Yes
+CUST-0554,0,No,No,64,No,Yes,Month-to-month,Credit card,47.21,2862.59,No
+CUST-0555,0,Yes,No,27,DSL,No,One year,Mailed check,43.34,1135.85,No
+CUST-0556,0,No,No,63,Fiber optic,No,Two year,Electronic check,37.52,2262.74,No
+CUST-0557,0,No,Yes,17,DSL,No internet service,Two year,Bank transfer,25.19,402.1,No
+CUST-0558,0,Yes,Yes,33,Fiber optic,Yes,One year,Credit card,50.82,1438.92,No
+CUST-0559,0,No,Yes,29,Fiber optic,No internet service,Month-to-month,Credit card,44.32,1180.16,Yes
+CUST-0560,0,No,No,13,Fiber optic,Yes,One year,Credit card,106.98,1322.9,No
+CUST-0561,0,No,Yes,46,No,No,Two year,Bank transfer,70.19,3072.57,Yes
+CUST-0562,0,Yes,Yes,35,No,Yes,One year,Electronic check,51.25,1625.08,No
+CUST-0563,0,Yes,Yes,6,No,No internet service,Month-to-month,Mailed check,72.24,429.65,Yes
+CUST-0564,0,No,Yes,69,DSL,No,Two year,Electronic check,32.53,1964.23,No
+CUST-0565,0,No,No,47,Fiber optic,No,One year,Credit card,59.96,2606.91,No
+CUST-0566,0,Yes,Yes,25,DSL,No internet service,One year,Credit card,76.36,1820.48,No
+CUST-0567,0,Yes,No,66,Fiber optic,Yes,Month-to-month,Mailed check,64.0,4032.11,No
+CUST-0568,0,Yes,No,10,Fiber optic,Yes,One year,Electronic check,56.16,532.0,No
+CUST-0569,0,No,Yes,56,Fiber optic,No internet service,Month-to-month,Credit card,109.45,5462.91,Yes
+CUST-0570,1,No,No,30,Fiber optic,No,One year,Credit card,99.23,2600.12,No
+CUST-0571,0,Yes,No,5,No,Yes,Month-to-month,Electronic check,76.11,359.77,Yes
+CUST-0572,0,No,No,33,DSL,No,One year,Credit card,71.24,2209.62,Yes
+CUST-0573,0,No,No,65,Fiber optic,No,Two year,Electronic check,75.86,4323.92,No
+CUST-0574,1,No,No,18,Fiber optic,Yes,Month-to-month,Credit card,38.12,655.81,No
+CUST-0575,1,No,No,49,DSL,Yes,Two year,Electronic check,55.56,2499.95,No
+CUST-0576,0,No,No,11,DSL,Yes,Month-to-month,Mailed check,23.55,246.14,No
+CUST-0577,1,No,Yes,26,No,No,Two year,Credit card,62.8,1592.97,No
+CUST-0578,0,No,Yes,63,No,No internet service,One year,Mailed check,68.87,3798.45,Yes
+CUST-0579,0,Yes,No,59,No,No internet service,One year,Credit card,40.5,2037.94,Yes
+CUST-0580,0,Yes,No,27,No,No,One year,Credit card,106.76,2787.01,No
+CUST-0581,0,Yes,Yes,49,DSL,Yes,Two year,Bank transfer,101.85,4698.47,No
+CUST-0582,1,Yes,Yes,33,Fiber optic,No internet service,Month-to-month,Electronic check,84.99,2678.31,Yes
+CUST-0583,0,Yes,Yes,1,Fiber optic,No,Month-to-month,Mailed check,68.0,66.35,Yes
+CUST-0584,1,Yes,Yes,21,Fiber optic,Yes,One year,Mailed check,98.3,2003.24,No
+CUST-0585,0,Yes,No,55,Fiber optic,No internet service,Two year,Mailed check,31.76,1736.56,No
+CUST-0586,0,Yes,No,6,Fiber optic,No,One year,Electronic check,91.15,508.83,No
+CUST-0587,0,Yes,Yes,69,Fiber optic,No,One year,Bank transfer,31.23,1989.54,No
+CUST-0588,0,No,Yes,5,Fiber optic,No,Month-to-month,Mailed check,91.48,416.36,Yes
+CUST-0589,0,No,Yes,3,DSL,Yes,Two year,Electronic check,44.82,117.39,No
+CUST-0590,0,Yes,Yes,53,Fiber optic,Yes,Month-to-month,Credit card,98.94,4907.64,No
+CUST-0591,1,No,No,23,Fiber optic,No,Month-to-month,Mailed check,104.96,2152.28,Yes
+CUST-0592,0,No,Yes,53,Fiber optic,Yes,Month-to-month,Mailed check,33.39,1748.78,No
+CUST-0593,0,Yes,Yes,37,DSL,No,Month-to-month,Bank transfer,61.64,2138.09,Yes
+CUST-0594,0,Yes,Yes,17,Fiber optic,No,Month-to-month,Mailed check,108.29,1728.5,No
+CUST-0595,0,Yes,No,1,DSL,No,Month-to-month,Mailed check,63.51,57.36,Yes
+CUST-0596,1,No,No,51,Fiber optic,No,One year,Credit card,97.72,4275.03,No
+CUST-0597,0,No,No,45,Fiber optic,No internet service,Month-to-month,Electronic check,72.99,2807.51,No
+CUST-0598,0,Yes,Yes,4,Fiber optic,No internet service,Month-to-month,Electronic check,53.78,196.51,Yes
+CUST-0599,0,No,Yes,62,DSL,No,Month-to-month,Bank transfer,45.72,2445.4,Yes
+CUST-0600,0,No,Yes,65,Fiber optic,Yes,Month-to-month,Credit card,38.29,2342.08,Yes
+CUST-0601,0,No,No,32,Fiber optic,Yes,Month-to-month,Electronic check,88.56,2783.32,Yes
+CUST-0602,0,Yes,No,34,Fiber optic,No,Month-to-month,Credit card,54.79,1830.14,Yes
+CUST-0603,0,No,Yes,39,Fiber optic,Yes,One year,Electronic check,66.01,2442.73,No
+CUST-0604,0,No,Yes,26,Fiber optic,Yes,One year,Credit card,64.31,1474.23,No
+CUST-0605,0,No,No,34,Fiber optic,Yes,One year,Bank transfer,71.96,2396.36,Yes
+CUST-0606,0,No,Yes,54,DSL,No,Month-to-month,Mailed check,97.9,5196.27,No
+CUST-0607,0,No,Yes,3,DSL,No internet service,Month-to-month,Bank transfer,108.27,285.67,Yes
+CUST-0608,0,No,Yes,50,Fiber optic,Yes,Two year,Electronic check,56.68,2722.38,No
+CUST-0609,0,No,No,12,Fiber optic,No,Month-to-month,Bank transfer,94.48,1012.42,No
+CUST-0610,0,Yes,Yes,65,Fiber optic,No,Month-to-month,Mailed check,88.81,5601.76,Yes
+CUST-0611,1,Yes,Yes,54,DSL,Yes,Month-to-month,Bank transfer,71.62,3865.88,No
+CUST-0612,0,No,Yes,5,DSL,No internet service,Month-to-month,Electronic check,106.04,453.06,Yes
+CUST-0613,0,Yes,Yes,57,Fiber optic,No,Month-to-month,Electronic check,38.04,2134.9,No
+CUST-0614,1,No,No,17,DSL,No,Month-to-month,Bank transfer,29.83,478.4,Yes
+CUST-0615,0,No,No,47,Fiber optic,No,One year,Mailed check,96.86,4534.24,Yes
+CUST-0616,0,No,No,23,DSL,Yes,Month-to-month,Bank transfer,59.52,1259.1,No
+CUST-0617,0,Yes,Yes,14,Fiber optic,No,One year,Mailed check,96.23,1316.38,No
+CUST-0618,0,No,No,66,No,Yes,One year,Credit card,100.38,5693.32,No
+CUST-0619,0,No,Yes,51,DSL,No internet service,Two year,Mailed check,25.62,1176.34,No
+CUST-0620,0,Yes,No,38,Fiber optic,No,One year,Credit card,99.51,3252.19,Yes
+CUST-0621,1,Yes,Yes,64,DSL,No,Two year,Bank transfer,60.35,3848.11,Yes
+CUST-0622,0,No,No,38,Fiber optic,Yes,Month-to-month,Mailed check,65.94,2436.93,Yes
+CUST-0623,0,Yes,No,50,Fiber optic,No,Month-to-month,Credit card,76.39,3735.02,Yes
+CUST-0624,0,Yes,No,30,Fiber optic,No,Month-to-month,Credit card,103.37,3072.24,Yes
+CUST-0625,0,No,Yes,51,Fiber optic,No,One year,Credit card,21.72,955.7,Yes
+CUST-0626,0,No,Yes,63,No,No,Two year,Electronic check,62.92,3598.64,No
+CUST-0627,0,No,Yes,52,DSL,No,Month-to-month,Bank transfer,81.89,3664.91,Yes
+CUST-0628,0,Yes,No,38,DSL,No internet service,Two year,Credit card,85.04,2848.97,No
+CUST-0629,0,Yes,Yes,30,No,No,Month-to-month,Mailed check,82.33,2184.39,Yes
+CUST-0630,1,Yes,Yes,51,Fiber optic,No internet service,Two year,Credit card,32.1,1506.73,No
+CUST-0631,1,No,Yes,5,No,No internet service,Month-to-month,Electronic check,46.95,208.99,Yes
+CUST-0632,0,Yes,Yes,29,Fiber optic,No,Month-to-month,Bank transfer,52.28,1311.67,Yes
+CUST-0633,0,Yes,Yes,4,No,Yes,Month-to-month,Electronic check,92.4,323.45,Yes
+CUST-0634,0,No,Yes,10,Fiber optic,No,Month-to-month,Electronic check,45.09,393.23,Yes
+CUST-0635,1,No,No,56,Fiber optic,No internet service,Month-to-month,Electronic check,38.96,2172.95,No
+CUST-0636,0,No,No,17,No,Yes,Month-to-month,Mailed check,106.17,1739.72,Yes
+CUST-0637,0,Yes,Yes,17,Fiber optic,No,Two year,Bank transfer,20.8,351.89,No
+CUST-0638,0,No,No,69,DSL,No internet service,Month-to-month,Bank transfer,109.8,6939.5,Yes
+CUST-0639,0,Yes,No,34,DSL,No,Month-to-month,Mailed check,80.91,2453.17,Yes
+CUST-0640,0,Yes,Yes,6,DSL,No,One year,Bank transfer,94.56,550.19,No
+CUST-0641,0,No,Yes,53,DSL,Yes,One year,Electronic check,46.52,2216.39,No
+CUST-0642,0,No,No,66,DSL,Yes,Month-to-month,Bank transfer,21.29,1257.47,No
+CUST-0643,0,No,Yes,43,Fiber optic,No internet service,Month-to-month,Mailed check,86.41,3287.87,Yes
+CUST-0644,0,No,No,23,Fiber optic,Yes,Month-to-month,Electronic check,95.07,1901.15,No
+CUST-0645,0,No,No,55,Fiber optic,Yes,Month-to-month,Mailed check,86.64,4233.73,Yes
+CUST-0646,1,Yes,No,16,Fiber optic,No internet service,One year,Credit card,32.86,474.92,No
+CUST-0647,0,Yes,Yes,8,DSL,No,Month-to-month,Electronic check,87.81,668.13,No
+CUST-0648,1,Yes,No,4,DSL,No internet service,Month-to-month,Electronic check,89.2,306.63,Yes
+CUST-0649,0,No,Yes,4,DSL,No internet service,One year,Bank transfer,79.27,279.53,Yes
+CUST-0650,0,Yes,Yes,56,Fiber optic,Yes,Month-to-month,Electronic check,88.95,4838.51,Yes
+CUST-0651,0,No,Yes,25,DSL,Yes,One year,Mailed check,96.13,2095.73,No
+CUST-0652,0,No,Yes,67,DSL,No,Month-to-month,Bank transfer,75.22,4542.81,Yes
+CUST-0653,0,Yes,Yes,67,Fiber optic,No,Two year,Credit card,27.97,1835.95,No
+CUST-0654,0,Yes,No,27,No,Yes,Month-to-month,Mailed check,63.89,1506.36,Yes
+CUST-0655,0,No,Yes,32,DSL,No,Two year,Credit card,26.99,744.85,No
+CUST-0656,0,Yes,Yes,50,Fiber optic,Yes,One year,Credit card,56.68,2614.88,No
+CUST-0657,0,No,Yes,61,Fiber optic,No internet service,Month-to-month,Credit card,56.64,3093.51,No
+CUST-0658,1,Yes,Yes,51,Fiber optic,Yes,One year,Electronic check,25.94,1236.3,No
+CUST-0659,0,Yes,Yes,19,No,Yes,Two year,Mailed check,51.39,947.67,No
+CUST-0660,1,Yes,No,21,DSL,Yes,One year,Mailed check,29.99,548.28,No
+CUST-0661,0,Yes,Yes,5,DSL,No internet service,Two year,Electronic check,92.74,434.54,Yes
+CUST-0662,0,Yes,Yes,42,No,No,Two year,Bank transfer,105.29,4094.17,No
+CUST-0663,1,No,No,61,Fiber optic,No internet service,Month-to-month,Credit card,26.51,1409.49,No
+CUST-0664,0,Yes,Yes,22,Fiber optic,No,Month-to-month,Mailed check,105.96,2199.64,No
+CUST-0665,0,Yes,No,21,Fiber optic,No,One year,Electronic check,67.03,1254.26,No
+CUST-0666,0,Yes,No,70,Fiber optic,Yes,Month-to-month,Credit card,46.96,3034.66,Yes
+CUST-0667,1,No,No,1,No,No,Two year,Bank transfer,26.92,23.21,Yes
+CUST-0668,0,No,No,5,No,No,Two year,Bank transfer,65.06,298.93,Yes
+CUST-0669,0,No,Yes,12,Fiber optic,No,Month-to-month,Credit card,91.51,983.88,No
+CUST-0670,0,No,Yes,46,DSL,Yes,Month-to-month,Bank transfer,83.64,3744.93,No
+CUST-0671,0,No,No,34,No,No internet service,One year,Mailed check,24.52,715.75,No
+CUST-0672,0,Yes,No,49,DSL,Yes,Month-to-month,Mailed check,26.56,1187.94,Yes
+CUST-0673,0,Yes,Yes,45,DSL,No internet service,Two year,Mailed check,56.26,2326.04,No
+CUST-0674,0,Yes,No,27,No,Yes,Month-to-month,Bank transfer,46.58,1205.78,No
+CUST-0675,0,No,No,26,DSL,No,One year,Mailed check,40.91,995.74,No
+CUST-0676,0,No,No,47,DSL,No,Month-to-month,Electronic check,45.29,2022.37,No
+CUST-0677,0,Yes,Yes,56,DSL,No,One year,Mailed check,92.31,4996.48,Yes
+CUST-0678,0,No,No,63,No,No,Month-to-month,Mailed check,103.63,6393.74,Yes
+CUST-0679,1,No,Yes,48,Fiber optic,No,One year,Bank transfer,56.46,2431.16,No
+CUST-0680,0,No,Yes,61,Fiber optic,No,Month-to-month,Mailed check,101.55,5765.29,No
+CUST-0681,0,Yes,Yes,26,DSL,No,One year,Credit card,48.93,1241.67,No
+CUST-0682,0,Yes,No,36,Fiber optic,No,Two year,Electronic check,62.88,2260.1,No
+CUST-0683,0,No,No,1,Fiber optic,No internet service,Month-to-month,Bank transfer,40.34,39.67,Yes
+CUST-0684,0,No,Yes,8,DSL,Yes,Month-to-month,Electronic check,77.64,562.56,No
+CUST-0685,0,No,Yes,52,Fiber optic,No,Month-to-month,Credit card,108.11,4943.04,No
+CUST-0686,0,No,Yes,47,DSL,No,One year,Bank transfer,74.31,3225.07,No
+CUST-0687,0,Yes,No,56,No,No,One year,Bank transfer,52.2,2809.91,No
+CUST-0688,0,No,No,14,Fiber optic,No,Month-to-month,Mailed check,78.3,1012.76,Yes
+CUST-0689,0,Yes,Yes,28,No,No,Month-to-month,Electronic check,31.06,802.26,Yes
+CUST-0690,1,Yes,Yes,2,DSL,Yes,Month-to-month,Credit card,99.98,195.11,Yes
+CUST-0691,0,Yes,No,26,Fiber optic,Yes,One year,Credit card,65.28,1534.7,No
+CUST-0692,0,No,Yes,14,Fiber optic,Yes,Month-to-month,Bank transfer,60.44,828.36,No
+CUST-0693,0,Yes,No,59,Fiber optic,No,Two year,Mailed check,72.73,3909.25,Yes
+CUST-0694,0,Yes,No,56,No,No,Month-to-month,Bank transfer,76.23,3838.73,Yes
+CUST-0695,0,No,Yes,7,Fiber optic,No internet service,One year,Bank transfer,26.46,170.05,No
+CUST-0696,0,No,Yes,3,DSL,No,Month-to-month,Bank transfer,81.44,235.61,No
+CUST-0697,0,No,No,23,Fiber optic,Yes,Month-to-month,Bank transfer,41.77,834.76,Yes
+CUST-0698,0,Yes,No,18,Fiber optic,No internet service,One year,Credit card,84.26,1333.86,No
+CUST-0699,0,No,No,38,Fiber optic,No internet service,One year,Credit card,94.03,3547.12,No
+CUST-0700,0,Yes,No,15,DSL,No,Two year,Bank transfer,92.36,1214.06,Yes
+CUST-0701,0,Yes,No,64,Fiber optic,No,Month-to-month,Bank transfer,69.73,4173.35,Yes
+CUST-0702,0,No,Yes,28,DSL,No internet service,Month-to-month,Mailed check,66.82,1752.9,No
+CUST-0703,0,Yes,No,39,Fiber optic,No,One year,Bank transfer,32.86,1183.43,No
+CUST-0704,0,Yes,No,57,Fiber optic,No internet service,One year,Credit card,89.78,4844.76,No
+CUST-0705,0,Yes,No,17,Fiber optic,Yes,Month-to-month,Electronic check,44.43,668.05,Yes
+CUST-0706,1,Yes,Yes,44,DSL,Yes,Month-to-month,Credit card,64.7,2655.78,Yes
+CUST-0707,0,No,Yes,25,Fiber optic,No,Month-to-month,Mailed check,45.58,1032.19,No
+CUST-0708,1,Yes,No,17,DSL,No,Two year,Credit card,32.04,517.04,No
+CUST-0709,0,No,No,13,DSL,No internet service,Month-to-month,Electronic check,76.66,868.2,No
+CUST-0710,0,Yes,Yes,25,Fiber optic,No internet service,Month-to-month,Bank transfer,24.89,582.2,No
+CUST-0711,0,Yes,Yes,68,No,No,Month-to-month,Electronic check,87.38,5215.69,Yes
+CUST-0712,1,No,Yes,10,Fiber optic,Yes,Month-to-month,Bank transfer,48.58,433.23,No
+CUST-0713,0,Yes,Yes,67,Fiber optic,No internet service,Month-to-month,Bank transfer,20.01,1183.55,Yes
+CUST-0714,0,Yes,No,18,No,No,Month-to-month,Credit card,66.0,1042.38,Yes
+CUST-0715,0,Yes,Yes,34,No,Yes,Month-to-month,Credit card,24.22,801.95,Yes
+CUST-0716,0,Yes,No,8,DSL,No,Two year,Credit card,44.86,320.43,No
+CUST-0717,0,Yes,No,40,No,No,Month-to-month,Mailed check,83.63,3308.63,Yes
+CUST-0718,1,Yes,Yes,42,Fiber optic,No,Month-to-month,Credit card,25.64,1072.02,No
+CUST-0719,1,No,Yes,41,DSL,No,Two year,Mailed check,95.54,3665.23,No
+CUST-0720,0,No,Yes,6,DSL,No,One year,Credit card,20.34,106.35,No
+CUST-0721,1,No,Yes,52,Fiber optic,No internet service,Month-to-month,Bank transfer,42.21,1989.0,No
+CUST-0722,0,Yes,No,26,DSL,No,Month-to-month,Mailed check,86.68,2185.3,Yes
+CUST-0723,0,Yes,No,64,DSL,No,Month-to-month,Electronic check,48.46,2807.14,Yes
+CUST-0724,0,Yes,No,59,DSL,Yes,One year,Mailed check,29.17,1485.34,No
+CUST-0725,0,No,Yes,56,No,No,Two year,Mailed check,52.42,2740.36,No
+CUST-0726,1,Yes,No,59,No,Yes,One year,Electronic check,44.34,2555.28,No
+CUST-0727,0,No,Yes,70,DSL,Yes,One year,Mailed check,95.84,6503.44,No
+CUST-0728,0,Yes,No,33,No,No,One year,Bank transfer,48.2,1393.79,No
+CUST-0729,0,Yes,Yes,53,No,Yes,Month-to-month,Credit card,91.0,4586.26,No
+CUST-0730,0,Yes,No,22,Fiber optic,No,Month-to-month,Electronic check,100.27,1948.01,Yes
+CUST-0731,0,No,No,21,DSL,Yes,One year,Credit card,59.04,1094.45,No
+CUST-0732,1,Yes,Yes,70,Fiber optic,No,Two year,Bank transfer,101.89,6997.58,No
+CUST-0733,0,No,No,70,No,Yes,Month-to-month,Electronic check,53.96,3352.08,Yes
+CUST-0734,0,Yes,No,4,Fiber optic,Yes,One year,Credit card,106.77,379.88,No
+CUST-0735,0,Yes,Yes,62,DSL,Yes,Month-to-month,Credit card,28.04,1477.88,No
+CUST-0736,0,No,Yes,62,Fiber optic,No internet service,Month-to-month,Bank transfer,81.83,4975.04,No
+CUST-0737,0,Yes,Yes,24,Fiber optic,No internet service,Month-to-month,Credit card,64.44,1498.45,No
+CUST-0738,0,Yes,Yes,55,Fiber optic,Yes,Month-to-month,Bank transfer,54.89,2850.19,No
+CUST-0739,0,Yes,Yes,9,DSL,No,One year,Mailed check,76.94,666.52,Yes
+CUST-0740,0,Yes,No,3,DSL,No,Month-to-month,Bank transfer,83.35,218.25,No
+CUST-0741,0,No,Yes,31,No,No internet service,One year,Mailed check,20.39,580.73,No
+CUST-0742,0,No,No,40,No,No,One year,Electronic check,35.03,1264.84,No
+CUST-0743,0,Yes,No,36,DSL,No,Two year,Credit card,84.17,2618.23,No
+CUST-0744,0,Yes,Yes,24,No,Yes,Month-to-month,Bank transfer,79.97,1771.34,No
+CUST-0745,0,No,No,6,DSL,No,Month-to-month,Bank transfer,106.94,634.01,Yes
+CUST-0746,1,Yes,No,66,Fiber optic,No internet service,Month-to-month,Credit card,88.49,4999.38,Yes
+CUST-0747,0,No,Yes,4,Fiber optic,No,Two year,Credit card,105.57,377.4,Yes
+CUST-0748,0,Yes,No,6,No,Yes,Two year,Electronic check,83.23,440.02,No
+CUST-0749,0,No,Yes,51,No,Yes,Month-to-month,Electronic check,46.82,2114.94,No
+CUST-0750,0,No,Yes,62,DSL,No,Two year,Bank transfer,29.48,1802.66,Yes
+CUST-0751,0,No,Yes,57,No,No,Month-to-month,Electronic check,90.36,4739.56,No
+CUST-0752,1,No,No,66,DSL,No,One year,Mailed check,77.97,4734.05,No
+CUST-0753,0,Yes,No,8,Fiber optic,No internet service,Month-to-month,Electronic check,24.34,187.73,No
+CUST-0754,0,Yes,No,26,Fiber optic,Yes,One year,Electronic check,52.4,1189.61,No
+CUST-0755,0,No,No,51,Fiber optic,No,Month-to-month,Bank transfer,106.11,4995.4,Yes
+CUST-0756,0,No,Yes,45,DSL,No internet service,Two year,Mailed check,65.04,2676.55,No
+CUST-0757,0,No,No,44,No,No,One year,Electronic check,58.95,2436.97,No
+CUST-0758,1,No,Yes,5,DSL,Yes,One year,Mailed check,61.19,305.93,No
+CUST-0759,0,Yes,No,70,DSL,No,Month-to-month,Mailed check,38.8,2622.07,No
+CUST-0760,0,No,No,26,Fiber optic,No internet service,Month-to-month,Mailed check,53.18,1257.8,No
+CUST-0761,0,No,No,68,Fiber optic,Yes,Month-to-month,Credit card,53.28,3529.32,Yes
+CUST-0762,0,No,No,19,No,No internet service,Month-to-month,Credit card,24.71,411.09,No
+CUST-0763,0,No,No,20,Fiber optic,No internet service,Month-to-month,Credit card,89.08,1522.5,Yes
+CUST-0764,0,No,Yes,12,DSL,Yes,Two year,Credit card,57.49,607.55,Yes
+CUST-0765,0,No,No,47,No,No,One year,Bank transfer,94.0,3980.89,No
+CUST-0766,0,No,No,1,Fiber optic,No,Month-to-month,Electronic check,96.53,89.44,Yes
+CUST-0767,0,Yes,No,14,DSL,No,Month-to-month,Credit card,39.08,515.53,No
+CUST-0768,0,No,No,64,Fiber optic,No,Month-to-month,Bank transfer,79.16,4998.31,Yes
+CUST-0769,0,No,Yes,38,Fiber optic,No internet service,One year,Electronic check,62.51,2200.74,No
+CUST-0770,0,No,No,37,Fiber optic,Yes,Month-to-month,Credit card,99.21,3396.16,No
+CUST-0771,0,Yes,Yes,11,Fiber optic,No,Two year,Electronic check,39.42,371.84,No
+CUST-0772,0,Yes,No,3,No,No,Month-to-month,Credit card,81.0,207.82,Yes
+CUST-0773,0,Yes,Yes,33,No,No,Two year,Bank transfer,74.7,2299.13,No
+CUST-0774,0,No,Yes,6,Fiber optic,No,Two year,Mailed check,46.58,255.93,No
+CUST-0775,0,No,Yes,50,DSL,Yes,Month-to-month,Mailed check,32.29,1575.55,No
+CUST-0776,1,No,Yes,10,No,No,Two year,Electronic check,78.65,687.48,Yes
+CUST-0777,0,Yes,Yes,5,Fiber optic,No,Month-to-month,Bank transfer,86.47,369.12,Yes
+CUST-0778,0,No,No,23,Fiber optic,Yes,Two year,Mailed check,48.41,1021.41,No
+CUST-0779,0,Yes,Yes,10,Fiber optic,No internet service,Month-to-month,Credit card,78.03,691.05,Yes
+CUST-0780,0,Yes,No,44,No,No internet service,Two year,Mailed check,55.56,2096.14,No
+CUST-0781,0,Yes,Yes,2,Fiber optic,No,Two year,Electronic check,84.19,161.42,Yes
+CUST-0782,0,Yes,Yes,13,DSL,No,Two year,Electronic check,37.93,427.38,Yes
+CUST-0783,0,Yes,No,40,Fiber optic,No,One year,Bank transfer,100.12,3769.51,Yes
+CUST-0784,0,No,Yes,2,No,Yes,Month-to-month,Electronic check,45.87,81.85,Yes
+CUST-0785,0,No,Yes,65,DSL,Yes,Month-to-month,Mailed check,53.1,3023.6,Yes
+CUST-0786,0,Yes,Yes,63,No,No,Month-to-month,Mailed check,25.23,1441.61,No
+CUST-0787,0,No,Yes,17,Fiber optic,Yes,Month-to-month,Mailed check,30.04,495.47,No
+CUST-0788,0,No,No,9,Fiber optic,Yes,One year,Mailed check,66.43,543.35,Yes
+CUST-0789,0,Yes,Yes,15,DSL,Yes,Month-to-month,Bank transfer,44.08,636.48,No
+CUST-0790,0,Yes,Yes,24,DSL,Yes,Two year,Credit card,95.19,1984.88,No
+CUST-0791,0,No,No,38,No,Yes,One year,Credit card,21.32,782.55,Yes
+CUST-0792,1,No,No,35,DSL,No internet service,Two year,Bank transfer,54.12,1677.39,No
+CUST-0793,0,No,Yes,49,Fiber optic,Yes,Month-to-month,Electronic check,50.36,2348.23,No
+CUST-0794,0,No,Yes,69,Fiber optic,Yes,Two year,Credit card,21.74,1402.36,No
+CUST-0795,0,Yes,No,62,DSL,Yes,Two year,Electronic check,31.19,1913.23,No
+CUST-0796,0,No,Yes,60,DSL,No internet service,Month-to-month,Credit card,57.23,3118.23,Yes
+CUST-0797,0,Yes,No,50,Fiber optic,No,One year,Electronic check,64.36,2767.24,No
+CUST-0798,0,Yes,Yes,9,No,No,One year,Bank transfer,56.39,432.84,No
+CUST-0799,0,No,No,34,Fiber optic,No internet service,Month-to-month,Mailed check,67.78,2244.67,No
+CUST-0800,0,No,No,35,Fiber optic,No,Month-to-month,Electronic check,73.56,2391.06,Yes
+CUST-0801,0,No,No,1,DSL,No,Month-to-month,Mailed check,20.89,20.19,No
+CUST-0802,1,Yes,Yes,40,Fiber optic,Yes,Month-to-month,Electronic check,61.77,2187.06,No
+CUST-0803,0,Yes,Yes,64,Fiber optic,No,Month-to-month,Electronic check,106.71,6158.53,No
+CUST-0804,0,Yes,Yes,22,No,No,Month-to-month,Electronic check,66.71,1254.1,Yes
+CUST-0805,0,Yes,Yes,60,Fiber optic,No,Month-to-month,Electronic check,80.98,4830.73,No
+CUST-0806,1,No,No,64,Fiber optic,Yes,Month-to-month,Electronic check,48.07,2923.21,No
+CUST-0807,0,Yes,No,11,DSL,No,Two year,Mailed check,89.66,976.38,No
+CUST-0808,0,Yes,No,14,No,Yes,Month-to-month,Electronic check,89.56,1115.7,No
+CUST-0809,0,No,Yes,60,DSL,Yes,Two year,Mailed check,66.92,3781.19,No
+CUST-0810,0,Yes,Yes,30,DSL,No,Month-to-month,Bank transfer,107.84,3079.18,Yes
+CUST-0811,1,Yes,Yes,35,Fiber optic,No internet service,Month-to-month,Credit card,31.3,983.36,No
+CUST-0812,0,No,No,37,Fiber optic,No,Month-to-month,Electronic check,21.53,778.46,Yes
+CUST-0813,0,Yes,Yes,5,Fiber optic,No,Month-to-month,Credit card,89.31,443.01,No
+CUST-0814,1,Yes,Yes,26,Fiber optic,Yes,Month-to-month,Mailed check,92.64,2367.04,Yes
+CUST-0815,0,Yes,No,62,Fiber optic,Yes,One year,Bank transfer,30.82,1836.05,No
+CUST-0816,0,Yes,No,4,DSL,Yes,Month-to-month,Bank transfer,43.9,156.57,No
+CUST-0817,0,No,Yes,42,No,No,One year,Bank transfer,21.58,808.69,No
+CUST-0818,0,Yes,No,18,Fiber optic,Yes,One year,Credit card,46.4,830.61,No
+CUST-0819,0,No,Yes,40,Fiber optic,Yes,Month-to-month,Mailed check,89.58,3051.25,No
+CUST-0820,0,Yes,No,39,Fiber optic,No,Month-to-month,Electronic check,66.62,2487.52,No
+CUST-0821,0,No,No,14,DSL,Yes,One year,Electronic check,51.33,686.96,Yes
+CUST-0822,0,No,No,32,Fiber optic,No,Month-to-month,Mailed check,53.46,1613.9,Yes
+CUST-0823,0,No,Yes,51,Fiber optic,No,Month-to-month,Credit card,20.12,1024.6,Yes
+CUST-0824,0,Yes,Yes,38,DSL,No,Two year,Electronic check,46.98,1600.97,No
+CUST-0825,0,Yes,Yes,23,Fiber optic,No,Month-to-month,Mailed check,78.18,1620.12,Yes
+CUST-0826,0,Yes,No,63,No,No,One year,Electronic check,107.68,5846.59,No
+CUST-0827,0,No,No,15,Fiber optic,No,Two year,Bank transfer,96.24,1322.94,No
+CUST-0828,0,Yes,No,25,No,No,Month-to-month,Electronic check,22.12,491.7,Yes
+CUST-0829,0,Yes,No,17,DSL,No internet service,Month-to-month,Credit card,100.87,1545.9,Yes
+CUST-0830,0,Yes,Yes,66,DSL,Yes,Month-to-month,Mailed check,90.49,5824.14,No
+CUST-0831,0,Yes,Yes,53,DSL,Yes,Month-to-month,Credit card,90.23,4735.91,No
+CUST-0832,0,No,Yes,51,Fiber optic,No internet service,Month-to-month,Mailed check,61.22,2740.87,Yes
+CUST-0833,0,No,No,39,DSL,No,One year,Bank transfer,55.82,1972.07,No
+CUST-0834,0,Yes,No,51,DSL,No,Month-to-month,Mailed check,47.26,2384.46,No
+CUST-0835,0,Yes,Yes,70,No,No,Month-to-month,Electronic check,25.91,1558.46,Yes
+CUST-0836,1,Yes,No,6,No,Yes,Two year,Electronic check,40.54,210.12,No
+CUST-0837,0,No,Yes,67,Fiber optic,No,Two year,Bank transfer,42.19,2471.75,No
+CUST-0838,0,Yes,No,7,DSL,No,One year,Mailed check,63.57,417.97,No
+CUST-0839,0,No,No,51,DSL,Yes,Month-to-month,Bank transfer,87.27,3883.61,Yes
+CUST-0840,1,No,Yes,42,DSL,No,One year,Electronic check,62.64,2618.28,Yes
+CUST-0841,0,Yes,Yes,64,Fiber optic,No internet service,Month-to-month,Credit card,25.21,1479.54,No
+CUST-0842,0,Yes,No,15,No,No,Month-to-month,Bank transfer,106.2,1473.89,Yes
+CUST-0843,0,Yes,Yes,29,Fiber optic,Yes,Month-to-month,Credit card,104.85,2697.05,No
+CUST-0844,1,No,Yes,33,DSL,No,Two year,Credit card,90.67,2754.67,No
+CUST-0845,0,No,No,27,Fiber optic,No,Month-to-month,Mailed check,109.22,2799.39,Yes
+CUST-0846,0,Yes,No,36,DSL,No internet service,Month-to-month,Bank transfer,69.0,2391.29,Yes
+CUST-0847,1,No,No,29,Fiber optic,No,Month-to-month,Credit card,106.65,2978.66,Yes
+CUST-0848,1,Yes,Yes,38,Fiber optic,Yes,Month-to-month,Credit card,26.8,953.92,No
+CUST-0849,1,Yes,No,57,Fiber optic,No,Two year,Mailed check,52.91,2972.6,No
+CUST-0850,0,No,No,27,DSL,No,One year,Mailed check,40.28,1057.77,No
+CUST-0851,0,No,No,55,DSL,Yes,One year,Electronic check,37.62,1993.7,No
+CUST-0852,0,No,No,33,No,No,Month-to-month,Credit card,32.67,925.39,No
+CUST-0853,0,No,No,68,DSL,No,Month-to-month,Electronic check,76.02,4399.29,Yes
+CUST-0854,0,Yes,Yes,66,DSL,No,Month-to-month,Credit card,90.32,5256.92,No
+CUST-0855,0,Yes,No,10,DSL,Yes,Month-to-month,Electronic check,72.05,684.14,Yes
+CUST-0856,0,Yes,No,5,DSL,No,Month-to-month,Mailed check,33.23,151.48,Yes
+CUST-0857,0,No,Yes,38,Fiber optic,No internet service,One year,Bank transfer,93.0,3217.22,Yes
+CUST-0858,0,Yes,No,13,No,No internet service,Month-to-month,Mailed check,77.24,986.74,Yes
+CUST-0859,0,No,No,31,DSL,No internet service,Month-to-month,Electronic check,54.93,1676.15,Yes
+CUST-0860,0,No,Yes,47,Fiber optic,No internet service,Month-to-month,Electronic check,80.67,3739.84,No
+CUST-0861,0,No,No,52,Fiber optic,Yes,Month-to-month,Bank transfer,43.39,2024.07,Yes
+CUST-0862,0,Yes,Yes,56,Fiber optic,No,Month-to-month,Credit card,51.07,2727.39,Yes
+CUST-0863,0,No,No,15,No,No,Two year,Electronic check,102.57,1370.46,No
+CUST-0864,0,No,Yes,29,No,No internet service,Two year,Electronic check,46.15,1175.86,No
+CUST-0865,0,No,Yes,8,DSL,Yes,Two year,Electronic check,62.3,437.44,Yes
+CUST-0866,0,No,No,5,Fiber optic,No internet service,Month-to-month,Bank transfer,100.11,451.15,Yes
+CUST-0867,0,No,Yes,29,Fiber optic,No,Month-to-month,Mailed check,83.69,2219.49,No
+CUST-0868,0,No,Yes,47,No,No internet service,Month-to-month,Electronic check,25.6,1172.69,Yes
+CUST-0869,0,No,No,68,Fiber optic,Yes,Month-to-month,Bank transfer,33.26,1963.1,Yes
+CUST-0870,1,No,No,45,No,Yes,Two year,Electronic check,20.71,894.89,No
+CUST-0871,0,No,Yes,2,Fiber optic,No,Month-to-month,Credit card,76.78,142.77,Yes
+CUST-0872,1,No,No,27,DSL,Yes,Month-to-month,Bank transfer,60.29,1453.96,No
+CUST-0873,1,No,Yes,36,Fiber optic,No internet service,Month-to-month,Electronic check,32.08,1067.02,No
+CUST-0874,0,No,Yes,36,No,Yes,Month-to-month,Bank transfer,106.21,3422.05,Yes
+CUST-0875,1,Yes,No,26,No,No,One year,Electronic check,67.67,1652.82,No
+CUST-0876,0,Yes,No,43,DSL,No,Month-to-month,Mailed check,41.77,1643.58,Yes
+CUST-0877,0,No,Yes,27,Fiber optic,No,Month-to-month,Electronic check,65.05,1536.21,Yes
+CUST-0878,0,No,No,69,DSL,No,Month-to-month,Bank transfer,81.17,4858.56,Yes
+CUST-0879,0,No,No,20,DSL,No,Month-to-month,Credit card,26.86,500.67,Yes
+CUST-0880,1,Yes,Yes,11,Fiber optic,Yes,One year,Credit card,44.72,484.72,No
+CUST-0881,0,Yes,Yes,38,DSL,Yes,Two year,Credit card,92.63,3173.56,No
+CUST-0882,0,Yes,Yes,6,No,No,Two year,Electronic check,61.37,353.47,No
+CUST-0883,0,No,Yes,23,DSL,No,One year,Mailed check,69.19,1509.89,No
+CUST-0884,0,No,Yes,47,No,No,Month-to-month,Electronic check,58.95,2742.2,Yes
+CUST-0885,0,No,Yes,46,DSL,No,One year,Credit card,23.95,1072.12,No
+CUST-0886,0,No,No,12,DSL,No,Month-to-month,Bank transfer,34.92,391.8,No
+CUST-0887,1,Yes,Yes,13,DSL,No,Month-to-month,Credit card,60.1,741.11,Yes
+CUST-0888,0,No,No,62,DSL,Yes,Two year,Bank transfer,38.83,2370.77,Yes
+CUST-0889,0,Yes,No,60,DSL,No,Month-to-month,Mailed check,24.5,1337.59,Yes
+CUST-0890,0,Yes,Yes,43,DSL,No internet service,Two year,Bank transfer,95.93,3708.45,No
+CUST-0891,0,No,No,68,Fiber optic,No internet service,Month-to-month,Electronic check,108.31,6272.26,No
+CUST-0892,0,Yes,Yes,5,DSL,No,One year,Electronic check,91.38,445.01,Yes
+CUST-0893,0,Yes,No,37,Fiber optic,No,One year,Electronic check,96.84,3476.11,No
+CUST-0894,0,Yes,Yes,31,Fiber optic,No internet service,Two year,Bank transfer,41.78,1121.2,No
+CUST-0895,1,Yes,Yes,9,No,No,One year,Electronic check,106.46,897.33,No
+CUST-0896,0,No,Yes,51,No,Yes,One year,Electronic check,37.72,1769.05,No
+CUST-0897,1,No,Yes,29,Fiber optic,Yes,Month-to-month,Electronic check,105.63,2658.33,Yes
+CUST-0898,0,Yes,No,40,DSL,No,Month-to-month,Mailed check,109.53,4368.43,Yes
+CUST-0899,0,No,No,41,DSL,No internet service,Month-to-month,Bank transfer,84.06,3040.48,No
+CUST-0900,0,Yes,No,11,No,No,One year,Bank transfer,108.3,1024.62,No
+CUST-0901,1,No,No,23,DSL,Yes,Month-to-month,Credit card,71.26,1539.37,Yes
+CUST-0902,0,No,No,1,DSL,Yes,One year,Bank transfer,43.36,41.66,No
+CUST-0903,1,No,Yes,46,DSL,No,Month-to-month,Mailed check,59.33,2333.08,No
+CUST-0904,1,No,Yes,21,DSL,No internet service,Month-to-month,Bank transfer,73.42,1462.89,No
+CUST-0905,0,No,Yes,36,DSL,No,One year,Mailed check,26.58,889.75,No
+CUST-0906,0,Yes,Yes,54,Fiber optic,No,Month-to-month,Mailed check,76.01,3552.44,No
+CUST-0907,0,No,Yes,57,DSL,Yes,Month-to-month,Bank transfer,108.31,5407.39,No
+CUST-0908,0,Yes,No,1,Fiber optic,No internet service,Month-to-month,Credit card,37.11,34.71,Yes
+CUST-0909,0,Yes,Yes,63,DSL,No,Two year,Electronic check,91.33,5146.5,Yes
+CUST-0910,0,No,Yes,54,DSL,Yes,One year,Electronic check,101.71,5441.52,No
+CUST-0911,0,Yes,No,55,No,No,Month-to-month,Bank transfer,104.93,5614.24,No
+CUST-0912,0,No,No,40,DSL,Yes,Month-to-month,Bank transfer,106.41,4245.91,No
+CUST-0913,0,Yes,Yes,15,No,Yes,Month-to-month,Mailed check,66.93,892.46,No
+CUST-0914,0,Yes,Yes,21,Fiber optic,Yes,One year,Bank transfer,107.96,2256.86,Yes
+CUST-0915,0,No,No,47,DSL,Yes,One year,Mailed check,88.16,3790.02,No
+CUST-0916,0,No,Yes,53,No,No,Month-to-month,Credit card,34.55,1651.93,No
+CUST-0917,0,No,Yes,9,DSL,No,Month-to-month,Bank transfer,62.92,485.61,Yes
+CUST-0918,0,No,Yes,52,No,No,Month-to-month,Electronic check,84.65,3776.37,Yes
+CUST-0919,0,Yes,No,57,DSL,No,One year,Electronic check,42.26,2297.54,No
+CUST-0920,0,No,Yes,26,No,Yes,One year,Bank transfer,77.66,1854.98,No
+CUST-0921,0,Yes,Yes,41,DSL,Yes,Month-to-month,Mailed check,79.99,2899.09,No
+CUST-0922,0,Yes,No,35,Fiber optic,No,Month-to-month,Electronic check,34.64,1142.2,Yes
+CUST-0923,0,Yes,No,63,Fiber optic,No,Month-to-month,Mailed check,70.86,3963.87,Yes
+CUST-0924,1,Yes,No,25,No,No,Two year,Bank transfer,89.45,2094.57,Yes
+CUST-0925,0,Yes,Yes,38,No,No internet service,Month-to-month,Bank transfer,64.9,2229.15,No
+CUST-0926,0,Yes,No,2,No,No,One year,Electronic check,21.09,41.06,No
+CUST-0927,0,No,Yes,7,No,No internet service,One year,Bank transfer,20.81,141.75,No
+CUST-0928,0,Yes,No,34,DSL,No,Month-to-month,Credit card,52.13,1633.47,No
+CUST-0929,0,Yes,Yes,17,DSL,Yes,Month-to-month,Credit card,103.36,1586.02,Yes
+CUST-0930,0,Yes,No,43,DSL,No,Month-to-month,Electronic check,40.58,1578.1,No
+CUST-0931,0,No,Yes,59,Fiber optic,Yes,One year,Credit card,77.09,4415.76,No
+CUST-0932,0,No,Yes,51,Fiber optic,No,One year,Mailed check,39.99,1833.96,No
+CUST-0933,0,Yes,No,54,Fiber optic,Yes,One year,Electronic check,48.95,2329.7,Yes
+CUST-0934,0,No,No,24,DSL,No internet service,Month-to-month,Electronic check,96.32,1994.29,No
+CUST-0935,1,Yes,Yes,25,Fiber optic,Yes,Month-to-month,Mailed check,85.6,1968.81,No
+CUST-0936,0,No,No,71,DSL,No internet service,Two year,Credit card,28.59,1872.21,No
+CUST-0937,0,Yes,Yes,52,DSL,No internet service,One year,Credit card,58.58,2973.47,No
+CUST-0938,0,No,No,70,Fiber optic,No,Month-to-month,Credit card,22.63,1399.05,No
+CUST-0939,0,No,No,33,Fiber optic,No,Two year,Electronic check,63.28,1894.34,No
+CUST-0940,0,No,Yes,49,Fiber optic,No,One year,Electronic check,79.62,3789.26,No
+CUST-0941,0,Yes,No,29,Fiber optic,No internet service,One year,Credit card,30.67,865.9,No
+CUST-0942,0,Yes,No,63,DSL,No,One year,Bank transfer,46.0,2630.49,No
+CUST-0943,0,Yes,Yes,22,Fiber optic,No,Two year,Credit card,55.81,1128.21,No
+CUST-0944,0,No,Yes,26,DSL,No,One year,Mailed check,102.76,2392.54,Yes
+CUST-0945,0,No,No,28,Fiber optic,No internet service,Month-to-month,Electronic check,109.39,3031.93,No
+CUST-0946,0,Yes,Yes,49,Fiber optic,No,Month-to-month,Mailed check,24.04,1022.23,No
+CUST-0947,0,No,No,71,DSL,No,Two year,Mailed check,88.49,6220.35,No
+CUST-0948,0,Yes,No,49,DSL,No,Month-to-month,Electronic check,53.46,2495.32,No
+CUST-0949,0,Yes,Yes,20,No,No internet service,Month-to-month,Bank transfer,55.32,1028.66,No
+CUST-0950,0,Yes,Yes,63,No,No,Month-to-month,Credit card,87.88,4733.1,Yes
+CUST-0951,0,Yes,Yes,61,Fiber optic,Yes,Month-to-month,Mailed check,102.66,5769.67,No
+CUST-0952,0,No,Yes,49,DSL,No,One year,Electronic check,105.58,4713.82,No
+CUST-0953,0,No,Yes,71,DSL,No internet service,Two year,Mailed check,71.94,4465.1,Yes
+CUST-0954,0,No,Yes,1,Fiber optic,No,Month-to-month,Credit card,52.14,49.45,No
+CUST-0955,0,Yes,No,13,No,No internet service,Month-to-month,Bank transfer,90.88,1176.33,No
+CUST-0956,1,No,No,51,DSL,Yes,Month-to-month,Bank transfer,42.59,2029.45,No
+CUST-0957,0,Yes,Yes,56,Fiber optic,No,Two year,Bank transfer,70.77,3793.55,No
+CUST-0958,0,Yes,No,62,DSL,No,One year,Electronic check,52.27,2787.9,No
+CUST-0959,0,Yes,No,32,No,No internet service,Month-to-month,Electronic check,79.1,2310.1,Yes
+CUST-0960,0,Yes,No,30,Fiber optic,Yes,Two year,Bank transfer,41.64,1083.62,No
+CUST-0961,0,Yes,No,29,Fiber optic,No internet service,Two year,Credit card,37.24,1017.24,No
+CUST-0962,0,Yes,Yes,49,DSL,No,Two year,Credit card,102.64,4982.95,Yes
+CUST-0963,1,No,No,45,Fiber optic,Yes,Two year,Electronic check,29.16,1245.63,Yes
+CUST-0964,1,No,No,30,DSL,No,Month-to-month,Bank transfer,65.54,1693.92,No
+CUST-0965,0,No,Yes,16,DSL,Yes,One year,Credit card,39.88,576.31,No
+CUST-0966,0,No,Yes,40,No,No,Month-to-month,Credit card,23.5,876.64,Yes
+CUST-0967,1,Yes,Yes,19,No,Yes,Two year,Credit card,23.24,402.03,No
+CUST-0968,0,Yes,Yes,18,No,Yes,One year,Electronic check,35.77,627.79,No
+CUST-0969,0,No,No,1,Fiber optic,No internet service,One year,Bank transfer,98.01,95.29,No
+CUST-0970,0,No,Yes,47,No,Yes,One year,Mailed check,45.42,2010.44,No
+CUST-0971,0,No,No,66,DSL,Yes,Month-to-month,Bank transfer,105.54,6311.0,Yes
+CUST-0972,0,No,No,38,DSL,No,Month-to-month,Bank transfer,72.35,2442.2,Yes
+CUST-0973,0,No,Yes,51,DSL,No,Two year,Electronic check,59.3,2618.68,No
+CUST-0974,0,No,Yes,63,Fiber optic,No,Two year,Credit card,72.21,4109.02,No
+CUST-0975,0,No,Yes,4,Fiber optic,No,Month-to-month,Credit card,66.5,242.59,Yes
+CUST-0976,0,No,Yes,1,DSL,No,Month-to-month,Electronic check,88.29,84.0,No
+CUST-0977,0,Yes,Yes,8,Fiber optic,No,Month-to-month,Electronic check,45.42,344.73,No
+CUST-0978,0,Yes,Yes,29,No,Yes,One year,Electronic check,51.77,1291.92,No
+CUST-0979,0,Yes,No,55,Fiber optic,Yes,Two year,Electronic check,100.47,5024.59,No
+CUST-0980,0,Yes,No,3,DSL,No,Month-to-month,Electronic check,105.18,276.81,Yes
+CUST-0981,1,No,No,32,DSL,No,Month-to-month,Mailed check,100.33,2804.49,Yes
+CUST-0982,1,Yes,No,10,DSL,No,Two year,Bank transfer,57.75,562.54,No
+CUST-0983,0,No,Yes,34,DSL,No,One year,Bank transfer,90.23,2626.94,Yes
+CUST-0984,0,Yes,Yes,55,Fiber optic,No,Month-to-month,Bank transfer,62.87,3156.59,Yes
+CUST-0985,0,No,No,32,Fiber optic,Yes,One year,Credit card,64.78,1814.32,No
+CUST-0986,0,No,No,50,Fiber optic,Yes,Month-to-month,Mailed check,38.42,1886.23,Yes
+CUST-0987,1,Yes,No,7,Fiber optic,No,Month-to-month,Bank transfer,73.2,478.35,No
+CUST-0988,1,Yes,Yes,8,No,No,One year,Credit card,36.75,260.1,Yes
+CUST-0989,0,No,Yes,65,DSL,No,One year,Mailed check,49.84,2997.81,Yes
+CUST-0990,0,No,Yes,57,Fiber optic,Yes,Two year,Mailed check,96.95,5303.57,Yes
+CUST-0991,0,No,No,67,No,No,One year,Credit card,38.64,2572.62,No
+CUST-0992,0,Yes,No,59,DSL,No internet service,One year,Mailed check,26.4,1375.47,No
+CUST-0993,0,Yes,Yes,54,DSL,Yes,Month-to-month,Credit card,26.21,1391.18,No
+CUST-0994,0,No,Yes,67,No,No,Month-to-month,Bank transfer,104.67,6943.78,No
+CUST-0995,0,Yes,No,51,DSL,No internet service,Month-to-month,Credit card,65.62,3304.66,No
+CUST-0996,0,No,No,8,Fiber optic,No,Month-to-month,Mailed check,56.85,429.93,Yes
+CUST-0997,0,Yes,Yes,34,DSL,No,One year,Bank transfer,92.98,2985.78,No
+CUST-0998,0,Yes,No,35,Fiber optic,Yes,Two year,Bank transfer,95.22,3034.36,No
+CUST-0999,0,Yes,Yes,32,DSL,No,Month-to-month,Electronic check,49.9,1537.49,No
